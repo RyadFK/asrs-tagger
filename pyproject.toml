@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "asrs-tagger"
+version = "0.1.0"
+description = "Multi-label tagging of NASA ASRS aviation safety reports"
+requires-python = ">=3.12"
+readme = "README.md"
+license = "MIT"
+dependencies = [
+  "numpy", "pandas>=2", "pyarrow", "scikit-learn>=1.10", "scipy",
+  "torch>=2.4", "transformers>=5", "huggingface_hub", "sentencepiece", "tiktoken", "protobuf",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]
+app = ["streamlit"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

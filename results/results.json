@@ -1,0 +1,4560 @@
+[
+  {
+    "model": "bow",
+    "text": "narrative",
+    "seed": 0,
+    "n_train": 37596,
+    "limit": null,
+    "n_test": 5133,
+    "temperature": 1.0838151089546781,
+    "calibration_error_before": 0.020627349620377856,
+    "calibration_error_after": 0.016578756764819944,
+    "test": {
+      "macro_f1": 0.501354911046882,
+      "micro_f1": 0.6110038915430126,
+      "macro_auc": 0.9102372497689245,
+      "macro_ap": 0.49996701747650346
+    },
+    "test_macro_f1_interval": [
+      0.4921126522937424,
+      0.509266943859991
+    ],
+    "test_with_0.5": {
+      "macro_f1": 0.37854944943971347,
+      "micro_f1": 0.5250010730074252,
+      "macro_auc": 0.9102372497689245,
+      "macro_ap": 0.49996701747650346
+    },
+    "per_label": {
+      "ATC Issue All Types": {
+        "threshold": 0.3373425304889679,
+        "f1": 0.7044943820224719,
+        "test_reports": 858
+      },
+      "Aircraft Equipment Problem Critical": {
+        "threshold": 0.24300116300582886,
+        "f1": 0.7458451560599919,
+        "test_reports": 1289
+      },
+      "Aircraft Equipment Problem Less Severe": {
+        "threshold": 0.3070809245109558,
+        "f1": 0.4755944931163955,
+        "test_reports": 923
+      },
+      "Airspace Violation All Types": {
+        "threshold": 0.23479633033275604,
+        "f1": 0.48826291079812206,
+        "test_reports": 239
+      },
+      "Conflict Airborne Conflict": {
+        "threshold": 0.2678920030593872,
+        "f1": 0.3509933774834437,
+        "test_reports": 212
+      },
+      "Conflict Ground Conflict, Critical": {
+        "threshold": 0.13832996785640717,
+        "f1": 0.6420545746388443,
+        "test_reports": 276
+      },
+      "Conflict Ground Conflict, Less Severe": {
+        "threshold": 0.17939786612987518,
+        "f1": 0.17424242424242425,
+        "test_reports": 62
+      },
+      "Conflict NMAC": {
+        "threshold": 0.18547958135604858,
+        "f1": 0.8253424657534246,
+        "test_reports": 561
+      },
+      "Deviation - Altitude Crossing Restriction Not Met": {
+        "threshold": 0.17189694941043854,
+        "f1": 0.47513812154696133,
+        "test_reports": 89
+      },
+      "Deviation - Altitude Excursion From Assigned Altitude": {
+        "threshold": 0.13280385732650757,
+        "f1": 0.4444444444444444,
+        "test_reports": 352
+      },
+      "Deviation - Altitude Overshoot": {
+        "threshold": 0.09900987148284912,
+        "f1": 0.44214876033057854,
+        "test_reports": 164
+      },
+      "Deviation - Speed All Types": {
+        "threshold": 0.21379142999649048,
+        "f1": 0.5182724252491694,
+        "test_reports": 144
+      },
+      "Deviation - Track / Heading All Types": {
+        "threshold": 0.2502143085002899,
+        "f1": 0.5555555555555556,
+        "test_reports": 362
+      },
+      "Deviation / Discrepancy - Procedural Clearance": {
+        "threshold": 0.219552144408226,
+        "f1": 0.5670682730923695,
+        "test_reports": 1333
+      },
+      "Deviation / Discrepancy - Procedural FAR": {
+        "threshold": 0.22383122146129608,
+        "f1": 0.358600583090379,
+        "test_reports": 935
+      },
+      "Deviation / Discrepancy - Procedural Hazardous Material Violation": {
+        "threshold": 0.1918996125459671,
+        "f1": 0.8109339407744874,
+        "test_reports": 252
+      },
+      "Deviation / Discrepancy - Procedural MEL / CDL": {
+        "threshold": 0.14060360193252563,
+        "f1": 0.46808510638297873,
+        "test_reports": 119
+      },
+      "Deviation / Discrepancy - Procedural Maintenance": {
+        "threshold": 0.09418061375617981,
+        "f1": 0.5916305916305916,
+        "test_reports": 353
+      },
+      "Deviation / Discrepancy - Procedural Other / Unknown": {
+        "threshold": 0.09258028864860535,
+        "f1": 0.0,
+        "test_reports": 18
+      },
+      "Deviation / Discrepancy - Procedural Published Material / Policy": {
+        "threshold": 0.1794891059398651,
+        "f1": 0.7582081246521981,
+        "test_reports": 3260
+      },
+      "Deviation / Discrepancy - Procedural Weight And Balance": {
+        "threshold": 0.2667416036128998,
+        "f1": 0.33636363636363636,
+        "test_reports": 138
+      },
+      "Flight Deck / Cabin / Aircraft Event Illness / Injury": {
+        "threshold": 0.3314989507198334,
+        "f1": 0.3770491803278688,
+        "test_reports": 122
+      },
+      "Flight Deck / Cabin / Aircraft Event Other / Unknown": {
+        "threshold": 0.18745973706245422,
+        "f1": 0.11538461538461539,
+        "test_reports": 86
+      },
+      "Flight Deck / Cabin / Aircraft Event Smoke / Fire / Fumes / Odor": {
+        "threshold": 0.5843769311904907,
+        "f1": 0.8176100628930818,
+        "test_reports": 354
+      },
+      "Ground Event / Encounter Ground Strike - Aircraft": {
+        "threshold": 0.15186794102191925,
+        "f1": 0.4714828897338403,
+        "test_reports": 99
+      },
+      "Ground Event / Encounter Loss Of Aircraft Control": {
+        "threshold": 0.12305005639791489,
+        "f1": 0.7289048473967684,
+        "test_reports": 285
+      },
+      "Ground Event / Encounter Object": {
+        "threshold": 0.09117783606052399,
+        "f1": 0.24285714285714285,
+        "test_reports": 55
+      },
+      "Ground Event / Encounter Other / Unknown": {
+        "threshold": 0.1898268312215805,
+        "f1": 0.18401937046004843,
+        "test_reports": 138
+      },
+      "Ground Excursion Runway": {
+        "threshold": 0.11850162595510483,
+        "f1": 0.6313131313131313,
+        "test_reports": 145
+      },
+      "Ground Incursion Runway": {
+        "threshold": 0.2533102333545685,
+        "f1": 0.5551839464882943,
+        "test_reports": 122
+      },
+      "Ground Incursion Taxiway": {
+        "threshold": 0.12459195405244827,
+        "f1": 0.46332046332046334,
+        "test_reports": 94
+      },
+      "Inflight Event / Encounter CFTT / CFIT": {
+        "threshold": 0.23957259953022003,
+        "f1": 0.8149732620320855,
+        "test_reports": 513
+      },
+      "Inflight Event / Encounter Fuel Issue": {
+        "threshold": 0.23648998141288757,
+        "f1": 0.6748971193415638,
+        "test_reports": 119
+      },
+      "Inflight Event / Encounter Loss Of Aircraft Control": {
+        "threshold": 0.14018753170967102,
+        "f1": 0.3096446700507614,
+        "test_reports": 163
+      },
+      "Inflight Event / Encounter Other / Unknown": {
+        "threshold": 0.06412049382925034,
+        "f1": 0.056451612903225805,
+        "test_reports": 59
+      },
+      "Inflight Event / Encounter Unstabilized Approach": {
+        "threshold": 0.17386721074581146,
+        "f1": 0.4221105527638191,
+        "test_reports": 145
+      },
+      "Inflight Event / Encounter Wake Vortex Encounter": {
+        "threshold": 0.28488731384277344,
+        "f1": 0.8370044052863436,
+        "test_reports": 116
+      },
+      "Inflight Event / Encounter Weather / Turbulence": {
+        "threshold": 0.3079715669155121,
+        "f1": 0.616,
+        "test_reports": 400
+      }
+    }
+  },
+  {
+    "model": "bow",
+    "text": "narrative",
+    "seed": 1,
+    "n_train": 37596,
+    "limit": null,
+    "n_test": 5133,
+    "temperature": 1.0919897844123894,
+    "calibration_error_before": 0.020888206875740018,
+    "calibration_error_after": 0.016423293112595914,
+    "test": {
+      "macro_f1": 0.5046894028751437,
+      "micro_f1": 0.6079478992127976,
+      "macro_auc": 0.9087966674400716,
+      "macro_ap": 0.4981032557419295
+    },
+    "test_macro_f1_interval": [
+      0.4950931478597702,
+      0.5126913850664883
+    ],
+    "test_with_0.5": {
+      "macro_f1": 0.37692500713378435,
+      "micro_f1": 0.5222962803698129,
+      "macro_auc": 0.9087966894924339,
+      "macro_ap": 0.4981032549360272
+    },
+    "per_label": {
+      "ATC Issue All Types": {
+        "threshold": 0.30282092094421387,
+        "f1": 0.70801317233809,
+        "test_reports": 858
+      },
+      "Aircraft Equipment Problem Critical": {
+        "threshold": 0.26505133509635925,
+        "f1": 0.7284934955937893,
+        "test_reports": 1289
+      },
+      "Aircraft Equipment Problem Less Severe": {
+        "threshold": 0.2858249843120575,
+        "f1": 0.49160671462829736,
+        "test_reports": 923
+      },
+      "Airspace Violation All Types": {
+        "threshold": 0.3136753737926483,
+        "f1": 0.44919786096256686,
+        "test_reports": 239
+      },
+      "Conflict Airborne Conflict": {
+        "threshold": 0.24493585526943207,
+        "f1": 0.35769828926905134,
+        "test_reports": 212
+      },
+      "Conflict Ground Conflict, Critical": {
+        "threshold": 0.1548062264919281,
+        "f1": 0.6540447504302926,
+        "test_reports": 276
+      },
+      "Conflict Ground Conflict, Less Severe": {
+        "threshold": 0.24012084305286407,
+        "f1": 0.15668202764976957,
+        "test_reports": 62
+      },
+      "Conflict NMAC": {
+        "threshold": 0.17273227870464325,
+        "f1": 0.8266438941076003,
+        "test_reports": 561
+      },
+      "Deviation - Altitude Crossing Restriction Not Met": {
+        "threshold": 0.23930251598358154,
+        "f1": 0.4378698224852071,
+        "test_reports": 89
+      },
+      "Deviation - Altitude Excursion From Assigned Altitude": {
+        "threshold": 0.16994108259677887,
+        "f1": 0.43137254901960786,
+        "test_reports": 352
+      },
+      "Deviation - Altitude Overshoot": {
+        "threshold": 0.11152638494968414,
+        "f1": 0.47165532879818595,
+        "test_reports": 164
+      },
+      "Deviation - Speed All Types": {
+        "threshold": 0.2774950861930847,
+        "f1": 0.5204460966542751,
+        "test_reports": 144
+      },
+      "Deviation - Track / Heading All Types": {
+        "threshold": 0.2835662364959717,
+        "f1": 0.5394932935916542,
+        "test_reports": 362
+      },
+      "Deviation / Discrepancy - Procedural Clearance": {
+        "threshold": 0.3303874135017395,
+        "f1": 0.5412926391382405,
+        "test_reports": 1333
+      },
+      "Deviation / Discrepancy - Procedural FAR": {
+        "threshold": 0.16902731359004974,
+        "f1": 0.38334434897554526,
+        "test_reports": 935
+      },
+      "Deviation / Discrepancy - Procedural Hazardous Material Violation": {
+        "threshold": 0.1483248472213745,
+        "f1": 0.8315098468271335,
+        "test_reports": 252
+      },
+      "Deviation / Discrepancy - Procedural MEL / CDL": {
+        "threshold": 0.20648165047168732,
+        "f1": 0.5051546391752577,
+        "test_reports": 119
+      },
+      "Deviation / Discrepancy - Procedural Maintenance": {
+        "threshold": 0.09711137413978577,
+        "f1": 0.6037735849056604,
+        "test_reports": 353
+      },
+      "Deviation / Discrepancy - Procedural Other / Unknown": {
+        "threshold": 0.05933947488665581,
+        "f1": 0.06451612903225806,
+        "test_reports": 18
+      },
+      "Deviation / Discrepancy - Procedural Published Material / Policy": {
+        "threshold": 0.18166886270046234,
+        "f1": 0.7596620030475135,
+        "test_reports": 3260
+      },
+      "Deviation / Discrepancy - Procedural Weight And Balance": {
+        "threshold": 0.16304762661457062,
+        "f1": 0.40892193308550184,
+        "test_reports": 138
+      },
+      "Flight Deck / Cabin / Aircraft Event Illness / Injury": {
+        "threshold": 0.3608575761318207,
+        "f1": 0.375,
+        "test_reports": 122
+      },
+      "Flight Deck / Cabin / Aircraft Event Other / Unknown": {
+        "threshold": 0.14747603237628937,
+        "f1": 0.11206896551724138,
+        "test_reports": 86
+      },
+      "Flight Deck / Cabin / Aircraft Event Smoke / Fire / Fumes / Odor": {
+        "threshold": 0.2680114507675171,
+        "f1": 0.861671469740634,
+        "test_reports": 354
+      },
+      "Ground Event / Encounter Ground Strike - Aircraft": {
+        "threshold": 0.11139718443155289,
+        "f1": 0.4553846153846154,
+        "test_reports": 99
+      },
+      "Ground Event / Encounter Loss Of Aircraft Control": {
+        "threshold": 0.08439266681671143,
+        "f1": 0.7133333333333334,
+        "test_reports": 285
+      },
+      "Ground Event / Encounter Object": {
+        "threshold": 0.060416508466005325,
+        "f1": 0.23595505617977527,
+        "test_reports": 55
+      },
+      "Ground Event / Encounter Other / Unknown": {
+        "threshold": 0.18872743844985962,
+        "f1": 0.18639798488664988,
+        "test_reports": 138
+      },
+      "Ground Excursion Runway": {
+        "threshold": 0.2191716879606247,
+        "f1": 0.6646884272997032,
+        "test_reports": 145
+      },
+      "Ground Incursion Runway": {
+        "threshold": 0.2594505846500397,
+        "f1": 0.5288135593220339,
+        "test_reports": 122
+      },
+      "Ground Incursion Taxiway": {
+        "threshold": 0.1062113493680954,
+        "f1": 0.4755244755244755,
+        "test_reports": 94
+      },
+      "Inflight Event / Encounter CFTT / CFIT": {
+        "threshold": 0.27351459860801697,
+        "f1": 0.7897664071190211,
+        "test_reports": 513
+      },
+      "Inflight Event / Encounter Fuel Issue": {
+        "threshold": 0.3012336492538452,
+        "f1": 0.672645739910314,
+        "test_reports": 119
+      },
+      "Inflight Event / Encounter Loss Of Aircraft Control": {
+        "threshold": 0.08891824632883072,
+        "f1": 0.37037037037037035,
+        "test_reports": 163
+      },
+      "Inflight Event / Encounter Other / Unknown": {
+        "threshold": 0.06553510576486588,
+        "f1": 0.04912280701754386,
+        "test_reports": 59
+      },
+      "Inflight Event / Encounter Unstabilized Approach": {
+        "threshold": 0.224154993891716,
+        "f1": 0.38227146814404434,
+        "test_reports": 145
+      },
+      "Inflight Event / Encounter Wake Vortex Encounter": {
+        "threshold": 0.16631993651390076,
+        "f1": 0.824,
+        "test_reports": 116
+      },
+      "Inflight Event / Encounter Weather / Turbulence": {
+        "threshold": 0.3514177203178406,
+        "f1": 0.6097902097902098,
+        "test_reports": 400
+      }
+    }
+  },
+  {
+    "model": "bow",
+    "text": "narrative",
+    "seed": 2,
+    "n_train": 37596,
+    "limit": null,
+    "n_test": 5133,
+    "temperature": 1.0940109470307209,
+    "calibration_error_before": 0.021546427152212614,
+    "calibration_error_after": 0.016954161397874347,
+    "test": {
+      "macro_f1": 0.5017779698618655,
+      "micro_f1": 0.6111790055959349,
+      "macro_auc": 0.9104283615902513,
+      "macro_ap": 0.4960862924947089
+    },
+    "test_macro_f1_interval": [
+      0.4918755066212145,
+      0.5105150133181693
+    ],
+    "test_with_0.5": {
+      "macro_f1": 0.373192337574425,
+      "micro_f1": 0.5170233041670277,
+      "macro_auc": 0.9104283649763734,
+      "macro_ap": 0.4960863033233656
+    },
+    "per_label": {
+      "ATC Issue All Types": {
+        "threshold": 0.26783809065818787,
+        "f1": 0.7050739957716702,
+        "test_reports": 858
+      },
+      "Aircraft Equipment Problem Critical": {
+        "threshold": 0.25493520498275757,
+        "f1": 0.7302113551595524,
+        "test_reports": 1289
+      },
+      "Aircraft Equipment Problem Less Severe": {
+        "threshold": 0.3213129937648773,
+        "f1": 0.4707933740191805,
+        "test_reports": 923
+      },
+      "Airspace Violation All Types": {
+        "threshold": 0.2284202128648758,
+        "f1": 0.45145631067961167,
+        "test_reports": 239
+      },
+      "Conflict Airborne Conflict": {
+        "threshold": 0.3537026345729828,
+        "f1": 0.36186770428015563,
+        "test_reports": 212
+      },
+      "Conflict Ground Conflict, Critical": {
+        "threshold": 0.22799977660179138,
+        "f1": 0.5964912280701754,
+        "test_reports": 276
+      },
+      "Conflict Ground Conflict, Less Severe": {
+        "threshold": 0.1847900003194809,
+        "f1": 0.1693548387096774,
+        "test_reports": 62
+      },
+      "Conflict NMAC": {
+        "threshold": 0.17769847810268402,
+        "f1": 0.8127147766323024,
+        "test_reports": 561
+      },
+      "Deviation - Altitude Crossing Restriction Not Met": {
+        "threshold": 0.2656569480895996,
+        "f1": 0.4074074074074074,
+        "test_reports": 89
+      },
+      "Deviation - Altitude Excursion From Assigned Altitude": {
+        "threshold": 0.15882623195648193,
+        "f1": 0.4371029224904701,
+        "test_reports": 352
+      },
+      "Deviation - Altitude Overshoot": {
+        "threshold": 0.1914156824350357,
+        "f1": 0.425531914893617,
+        "test_reports": 164
+      },
+      "Deviation - Speed All Types": {
+        "threshold": 0.2662694752216339,
+        "f1": 0.5130111524163569,
+        "test_reports": 144
+      },
+      "Deviation - Track / Heading All Types": {
+        "threshold": 0.2618415355682373,
+        "f1": 0.5538020086083214,
+        "test_reports": 362
+      },
+      "Deviation / Discrepancy - Procedural Clearance": {
+        "threshold": 0.19486336410045624,
+        "f1": 0.5724381625441696,
+        "test_reports": 1333
+      },
+      "Deviation / Discrepancy - Procedural FAR": {
+        "threshold": 0.1817857027053833,
+        "f1": 0.3983739837398374,
+        "test_reports": 935
+      },
+      "Deviation / Discrepancy - Procedural Hazardous Material Violation": {
+        "threshold": 0.1761646568775177,
+        "f1": 0.8397291196388262,
+        "test_reports": 252
+      },
+      "Deviation / Discrepancy - Procedural MEL / CDL": {
+        "threshold": 0.14384615421295166,
+        "f1": 0.4594594594594595,
+        "test_reports": 119
+      },
+      "Deviation / Discrepancy - Procedural Maintenance": {
+        "threshold": 0.09865079820156097,
+        "f1": 0.5783132530120482,
+        "test_reports": 353
+      },
+      "Deviation / Discrepancy - Procedural Other / Unknown": {
+        "threshold": 0.06823795288801193,
+        "f1": 0.07142857142857142,
+        "test_reports": 18
+      },
+      "Deviation / Discrepancy - Procedural Published Material / Policy": {
+        "threshold": 0.19648222625255585,
+        "f1": 0.7540425531914894,
+        "test_reports": 3260
+      },
+      "Deviation / Discrepancy - Procedural Weight And Balance": {
+        "threshold": 0.22237223386764526,
+        "f1": 0.3786008230452675,
+        "test_reports": 138
+      },
+      "Flight Deck / Cabin / Aircraft Event Illness / Injury": {
+        "threshold": 0.24596448242664337,
+        "f1": 0.40569395017793597,
+        "test_reports": 122
+      },
+      "Flight Deck / Cabin / Aircraft Event Other / Unknown": {
+        "threshold": 0.16488681733608246,
+        "f1": 0.14457831325301204,
+        "test_reports": 86
+      },
+      "Flight Deck / Cabin / Aircraft Event Smoke / Fire / Fumes / Odor": {
+        "threshold": 0.4911423921585083,
+        "f1": 0.8353658536585366,
+        "test_reports": 354
+      },
+      "Ground Event / Encounter Ground Strike - Aircraft": {
+        "threshold": 0.15220405161380768,
+        "f1": 0.4580152671755725,
+        "test_reports": 99
+      },
+      "Ground Event / Encounter Loss Of Aircraft Control": {
+        "threshold": 0.14955876767635345,
+        "f1": 0.7032136105860114,
+        "test_reports": 285
+      },
+      "Ground Event / Encounter Object": {
+        "threshold": 0.065761499106884,
+        "f1": 0.22662889518413598,
+        "test_reports": 55
+      },
+      "Ground Event / Encounter Other / Unknown": {
+        "threshold": 0.16601431369781494,
+        "f1": 0.19480519480519481,
+        "test_reports": 138
+      },
+      "Ground Excursion Runway": {
+        "threshold": 0.20456968247890472,
+        "f1": 0.6434782608695652,
+        "test_reports": 145
+      },
+      "Ground Incursion Runway": {
+        "threshold": 0.25303733348846436,
+        "f1": 0.5211267605633803,
+        "test_reports": 122
+      },
+      "Ground Incursion Taxiway": {
+        "threshold": 0.20070867240428925,
+        "f1": 0.4716981132075472,
+        "test_reports": 94
+      },
+      "Inflight Event / Encounter CFTT / CFIT": {
+        "threshold": 0.19630789756774902,
+        "f1": 0.8322981366459627,
+        "test_reports": 513
+      },
+      "Inflight Event / Encounter Fuel Issue": {
+        "threshold": 0.23110035061836243,
+        "f1": 0.6859504132231405,
+        "test_reports": 119
+      },
+      "Inflight Event / Encounter Loss Of Aircraft Control": {
+        "threshold": 0.09572289139032364,
+        "f1": 0.3492723492723493,
+        "test_reports": 163
+      },
+      "Inflight Event / Encounter Other / Unknown": {
+        "threshold": 0.10795514285564423,
+        "f1": 0.041237113402061855,
+        "test_reports": 59
+      },
+      "Inflight Event / Encounter Unstabilized Approach": {
+        "threshold": 0.1758360117673874,
+        "f1": 0.40594059405940597,
+        "test_reports": 145
+      },
+      "Inflight Event / Encounter Wake Vortex Encounter": {
+        "threshold": 0.26533928513526917,
+        "f1": 0.8376068376068376,
+        "test_reports": 116
+      },
+      "Inflight Event / Encounter Weather / Turbulence": {
+        "threshold": 0.36890122294425964,
+        "f1": 0.623448275862069,
+        "test_reports": 400
+      }
+    }
+  },
+  {
+    "model": "distilroberta-base (10 epochs)",
+    "text": "narrative",
+    "seed": 0,
+    "n_train": 37596,
+    "truncated_share": 0.24811150122353443,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.23421045194597953,
+        "val_macro_f1": 0.4815803753213836,
+        "seconds": 129
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.11804009609399958,
+        "val_macro_f1": 0.5855188033681704,
+        "seconds": 128
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.10106048922906531,
+        "val_macro_f1": 0.6059053300223067,
+        "seconds": 118
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.09222910592372113,
+        "val_macro_f1": 0.6111825077897998,
+        "seconds": 104
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.08540877125206146,
+        "val_macro_f1": 0.6176219619769812,
+        "seconds": 111
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.07938575509380787,
+        "val_macro_f1": 0.621225914084494,
+        "seconds": 109
+      },
+      {
+        "epoch": 7,
+        "train_loss": 0.07446443353878691,
+        "val_macro_f1": 0.6220892223399842,
+        "seconds": 105
+      },
+      {
+        "epoch": 8,
+        "train_loss": 0.06992356778221562,
+        "val_macro_f1": 0.6231328446653498,
+        "seconds": 100
+      },
+      {
+        "epoch": 9,
+        "train_loss": 0.06657084190465035,
+        "val_macro_f1": 0.6215926749428932,
+        "seconds": 104
+      },
+      {
+        "epoch": 10,
+        "train_loss": 0.06414474129439034,
+        "val_macro_f1": 0.6221161458318536,
+        "seconds": 123
+      }
+    ],
+    "epochs": 10,
+    "lr": 2e-05,
+    "batch": 16,
+    "max_length": 512,
+    "limit": null,
+    "device": "NVIDIA GeForce RTX 5090",
+    "n_test": 5133,
+    "temperature": 1.1312486778052717,
+    "calibration_error_before": 0.020313077219587198,
+    "calibration_error_after": 0.01449164323864091,
+    "test": {
+      "macro_f1": 0.5783685260985509,
+      "micro_f1": 0.6459495533728054,
+      "macro_auc": 0.9204488343783025,
+      "macro_ap": 0.6014926171295287
+    },
+    "test_macro_f1_interval": [
+      0.5683041786045017,
+      0.5876118152429672
+    ],
+    "test_with_0.5": {
+      "macro_f1": 0.5227894448432739,
+      "micro_f1": 0.6048115477145148,
+      "macro_auc": 0.9204488343783025,
+      "macro_ap": 0.6014926171295287
+    },
+    "per_label": {
+      "ATC Issue All Types": {
+        "threshold": 0.3338977098464966,
+        "f1": 0.7198177676537585,
+        "test_reports": 858
+      },
+      "Aircraft Equipment Problem Critical": {
+        "threshold": 0.21913409233093262,
+        "f1": 0.7475069804547267,
+        "test_reports": 1289
+      },
+      "Aircraft Equipment Problem Less Severe": {
+        "threshold": 0.2796630263328552,
+        "f1": 0.5442936951316839,
+        "test_reports": 923
+      },
+      "Airspace Violation All Types": {
+        "threshold": 0.32702183723449707,
+        "f1": 0.5368171021377672,
+        "test_reports": 239
+      },
+      "Conflict Airborne Conflict": {
+        "threshold": 0.48371171951293945,
+        "f1": 0.5190476190476191,
+        "test_reports": 212
+      },
+      "Conflict Ground Conflict, Critical": {
+        "threshold": 0.24623656272888184,
+        "f1": 0.7883211678832117,
+        "test_reports": 276
+      },
+      "Conflict Ground Conflict, Less Severe": {
+        "threshold": 0.20641259849071503,
+        "f1": 0.22950819672131148,
+        "test_reports": 62
+      },
+      "Conflict NMAC": {
+        "threshold": 0.43901365995407104,
+        "f1": 0.8558139534883721,
+        "test_reports": 561
+      },
+      "Deviation - Altitude Crossing Restriction Not Met": {
+        "threshold": 0.32097160816192627,
+        "f1": 0.5975609756097561,
+        "test_reports": 89
+      },
+      "Deviation - Altitude Excursion From Assigned Altitude": {
+        "threshold": 0.36288920044898987,
+        "f1": 0.4726735598227474,
+        "test_reports": 352
+      },
+      "Deviation - Altitude Overshoot": {
+        "threshold": 0.5000003576278687,
+        "f1": 0.47104247104247104,
+        "test_reports": 164
+      },
+      "Deviation - Speed All Types": {
+        "threshold": 0.39993584156036377,
+        "f1": 0.583941605839416,
+        "test_reports": 144
+      },
+      "Deviation - Track / Heading All Types": {
+        "threshold": 0.5592848062515259,
+        "f1": 0.5645438898450946,
+        "test_reports": 362
+      },
+      "Deviation / Discrepancy - Procedural Clearance": {
+        "threshold": 0.42756760120391846,
+        "f1": 0.5649769585253456,
+        "test_reports": 1333
+      },
+      "Deviation / Discrepancy - Procedural FAR": {
+        "threshold": 0.18470226228237152,
+        "f1": 0.3806818181818182,
+        "test_reports": 935
+      },
+      "Deviation / Discrepancy - Procedural Hazardous Material Violation": {
+        "threshold": 0.4258781969547272,
+        "f1": 0.9012875536480687,
+        "test_reports": 252
+      },
+      "Deviation / Discrepancy - Procedural MEL / CDL": {
+        "threshold": 0.41326504945755005,
+        "f1": 0.5948717948717949,
+        "test_reports": 119
+      },
+      "Deviation / Discrepancy - Procedural Maintenance": {
+        "threshold": 0.11747342348098755,
+        "f1": 0.6606334841628959,
+        "test_reports": 353
+      },
+      "Deviation / Discrepancy - Procedural Other / Unknown": {
+        "threshold": 0.043358489871025085,
+        "f1": 0.02857142857142857,
+        "test_reports": 18
+      },
+      "Deviation / Discrepancy - Procedural Published Material / Policy": {
+        "threshold": 0.27827391028404236,
+        "f1": 0.7155267730216396,
+        "test_reports": 3260
+      },
+      "Deviation / Discrepancy - Procedural Weight And Balance": {
+        "threshold": 0.2513996362686157,
+        "f1": 0.4881889763779528,
+        "test_reports": 138
+      },
+      "Flight Deck / Cabin / Aircraft Event Illness / Injury": {
+        "threshold": 0.15733680129051208,
+        "f1": 0.6643356643356644,
+        "test_reports": 122
+      },
+      "Flight Deck / Cabin / Aircraft Event Other / Unknown": {
+        "threshold": 0.24623656272888184,
+        "f1": 0.18181818181818182,
+        "test_reports": 86
+      },
+      "Flight Deck / Cabin / Aircraft Event Smoke / Fire / Fumes / Odor": {
+        "threshold": 0.5867348909378052,
+        "f1": 0.9226441631504922,
+        "test_reports": 354
+      },
+      "Ground Event / Encounter Ground Strike - Aircraft": {
+        "threshold": 0.4488159120082855,
+        "f1": 0.5903614457831325,
+        "test_reports": 99
+      },
+      "Ground Event / Encounter Loss Of Aircraft Control": {
+        "threshold": 0.19750916957855225,
+        "f1": 0.7796610169491526,
+        "test_reports": 285
+      },
+      "Ground Event / Encounter Object": {
+        "threshold": 0.19860608875751495,
+        "f1": 0.4755244755244755,
+        "test_reports": 55
+      },
+      "Ground Event / Encounter Other / Unknown": {
+        "threshold": 0.2619394063949585,
+        "f1": 0.2364217252396166,
+        "test_reports": 138
+      },
+      "Ground Excursion Runway": {
+        "threshold": 0.4385884702205658,
+        "f1": 0.7770700636942676,
+        "test_reports": 145
+      },
+      "Ground Incursion Runway": {
+        "threshold": 0.3933250308036804,
+        "f1": 0.5931558935361216,
+        "test_reports": 122
+      },
+      "Ground Incursion Taxiway": {
+        "threshold": 0.4554447829723358,
+        "f1": 0.5853658536585366,
+        "test_reports": 94
+      },
+      "Inflight Event / Encounter CFTT / CFIT": {
+        "threshold": 0.40117955207824707,
+        "f1": 0.8716861081654295,
+        "test_reports": 513
+      },
+      "Inflight Event / Encounter Fuel Issue": {
+        "threshold": 0.37981534004211426,
+        "f1": 0.7300380228136882,
+        "test_reports": 119
+      },
+      "Inflight Event / Encounter Loss Of Aircraft Control": {
+        "threshold": 0.3354354500770569,
+        "f1": 0.3904109589041096,
+        "test_reports": 163
+      },
+      "Inflight Event / Encounter Other / Unknown": {
+        "threshold": 0.250102162361145,
+        "f1": 0.12403100775193798,
+        "test_reports": 59
+      },
+      "Inflight Event / Encounter Unstabilized Approach": {
+        "threshold": 0.32778221368789673,
+        "f1": 0.5136986301369864,
+        "test_reports": 145
+      },
+      "Inflight Event / Encounter Wake Vortex Encounter": {
+        "threshold": 0.7808659076690674,
+        "f1": 0.8609865470852018,
+        "test_reports": 116
+      },
+      "Inflight Event / Encounter Weather / Turbulence": {
+        "threshold": 0.2880861759185791,
+        "f1": 0.7151664611590629,
+        "test_reports": 400
+      }
+    }
+  },
+  {
+    "model": "distilroberta-base (10 epochs)",
+    "text": "narrative",
+    "seed": 1,
+    "n_train": 37596,
+    "truncated_share": 0.24811150122353443,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.23517281074156152,
+        "val_macro_f1": 0.4749847367680225,
+        "seconds": 108
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.11923534482400468,
+        "val_macro_f1": 0.5746983603616064,
+        "seconds": 121
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.10239558510799357,
+        "val_macro_f1": 0.599635246769312,
+        "seconds": 112
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.09348885020201511,
+        "val_macro_f1": 0.6154975239736277,
+        "seconds": 118
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.08683615904222143,
+        "val_macro_f1": 0.6187543325910075,
+        "seconds": 122
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.08096836342139448,
+        "val_macro_f1": 0.6227236204713509,
+        "seconds": 111
+      },
+      {
+        "epoch": 7,
+        "train_loss": 0.07610590006601303,
+        "val_macro_f1": 0.6255492245190902,
+        "seconds": 109
+      },
+      {
+        "epoch": 8,
+        "train_loss": 0.07185484649336084,
+        "val_macro_f1": 0.6285164291750039,
+        "seconds": 109
+      },
+      {
+        "epoch": 9,
+        "train_loss": 0.06825549639444402,
+        "val_macro_f1": 0.627411817894969,
+        "seconds": 108
+      },
+      {
+        "epoch": 10,
+        "train_loss": 0.06565939933933476,
+        "val_macro_f1": 0.6276692462353999,
+        "seconds": 99
+      }
+    ],
+    "epochs": 10,
+    "lr": 2e-05,
+    "batch": 16,
+    "max_length": 512,
+    "limit": null,
+    "device": "NVIDIA GeForce RTX 5090",
+    "n_test": 5133,
+    "temperature": 1.1301700472097522,
+    "calibration_error_before": 0.02103155717507584,
+    "calibration_error_after": 0.015222018264275015,
+    "test": {
+      "macro_f1": 0.5794845458581046,
+      "micro_f1": 0.6514209294550317,
+      "macro_auc": 0.9223810498108411,
+      "macro_ap": 0.6037604792722484
+    },
+    "test_macro_f1_interval": [
+      0.5690979607785411,
+      0.5887191215942666
+    ],
+    "test_with_0.5": {
+      "macro_f1": 0.5167293147565032,
+      "micro_f1": 0.5922767693994396,
+      "macro_auc": 0.9223810498108411,
+      "macro_ap": 0.6037604792722484
+    },
+    "per_label": {
+      "ATC Issue All Types": {
+        "threshold": 0.3399275243282318,
+        "f1": 0.7193181818181819,
+        "test_reports": 858
+      },
+      "Aircraft Equipment Problem Critical": {
+        "threshold": 0.20620211958885193,
+        "f1": 0.7556451612903226,
+        "test_reports": 1289
+      },
+      "Aircraft Equipment Problem Less Severe": {
+        "threshold": 0.2538131773471832,
+        "f1": 0.5372460496613995,
+        "test_reports": 923
+      },
+      "Airspace Violation All Types": {
+        "threshold": 0.44065916538238525,
+        "f1": 0.49025069637883006,
+        "test_reports": 239
+      },
+      "Conflict Airborne Conflict": {
+        "threshold": 0.37726595997810364,
+        "f1": 0.4970873786407767,
+        "test_reports": 212
+      },
+      "Conflict Ground Conflict, Critical": {
+        "threshold": 0.23592446744441986,
+        "f1": 0.8066914498141264,
+        "test_reports": 276
+      },
+      "Conflict Ground Conflict, Less Severe": {
+        "threshold": 0.2671264708042145,
+        "f1": 0.18627450980392157,
+        "test_reports": 62
+      },
+      "Conflict NMAC": {
+        "threshold": 0.2808752655982971,
+        "f1": 0.8571428571428571,
+        "test_reports": 561
+      },
+      "Deviation - Altitude Crossing Restriction Not Met": {
+        "threshold": 0.3445960581302643,
+        "f1": 0.5562130177514792,
+        "test_reports": 89
+      },
+      "Deviation - Altitude Excursion From Assigned Altitude": {
+        "threshold": 0.29720810055732727,
+        "f1": 0.49162011173184356,
+        "test_reports": 352
+      },
+      "Deviation - Altitude Overshoot": {
+        "threshold": 0.34694162011146545,
+        "f1": 0.5170068027210885,
+        "test_reports": 164
+      },
+      "Deviation - Speed All Types": {
+        "threshold": 0.3651654124259949,
+        "f1": 0.5748031496062992,
+        "test_reports": 144
+      },
+      "Deviation - Track / Heading All Types": {
+        "threshold": 0.533218264579773,
+        "f1": 0.5837479270315091,
+        "test_reports": 362
+      },
+      "Deviation / Discrepancy - Procedural Clearance": {
+        "threshold": 0.3540228009223938,
+        "f1": 0.5739592559787422,
+        "test_reports": 1333
+      },
+      "Deviation / Discrepancy - Procedural FAR": {
+        "threshold": 0.20171292126178741,
+        "f1": 0.3462109955423477,
+        "test_reports": 935
+      },
+      "Deviation / Discrepancy - Procedural Hazardous Material Violation": {
+        "threshold": 0.5514463782310486,
+        "f1": 0.9079229122055674,
+        "test_reports": 252
+      },
+      "Deviation / Discrepancy - Procedural MEL / CDL": {
+        "threshold": 0.28367623686790466,
+        "f1": 0.5990338164251208,
+        "test_reports": 119
+      },
+      "Deviation / Discrepancy - Procedural Maintenance": {
+        "threshold": 0.1261375993490219,
+        "f1": 0.6342229199372057,
+        "test_reports": 353
+      },
+      "Deviation / Discrepancy - Procedural Other / Unknown": {
+        "threshold": 0.044394541531801224,
+        "f1": 0.039603960396039604,
+        "test_reports": 18
+      },
+      "Deviation / Discrepancy - Procedural Published Material / Policy": {
+        "threshold": 0.20733588933944702,
+        "f1": 0.7400238237045861,
+        "test_reports": 3260
+      },
+      "Deviation / Discrepancy - Procedural Weight And Balance": {
+        "threshold": 0.23842576146125793,
+        "f1": 0.4730290456431535,
+        "test_reports": 138
+      },
+      "Flight Deck / Cabin / Aircraft Event Illness / Injury": {
+        "threshold": 0.2753242552280426,
+        "f1": 0.6425992779783394,
+        "test_reports": 122
+      },
+      "Flight Deck / Cabin / Aircraft Event Other / Unknown": {
+        "threshold": 0.35639768838882446,
+        "f1": 0.16417910447761194,
+        "test_reports": 86
+      },
+      "Flight Deck / Cabin / Aircraft Event Smoke / Fire / Fumes / Odor": {
+        "threshold": 0.7135059833526611,
+        "f1": 0.918918918918919,
+        "test_reports": 354
+      },
+      "Ground Event / Encounter Ground Strike - Aircraft": {
+        "threshold": 0.2979305386543274,
+        "f1": 0.6320754716981132,
+        "test_reports": 99
+      },
+      "Ground Event / Encounter Loss Of Aircraft Control": {
+        "threshold": 0.1645880788564682,
+        "f1": 0.7695099818511797,
+        "test_reports": 285
+      },
+      "Ground Event / Encounter Object": {
+        "threshold": 0.24603845179080963,
+        "f1": 0.5365853658536586,
+        "test_reports": 55
+      },
+      "Ground Event / Encounter Other / Unknown": {
+        "threshold": 0.2212999016046524,
+        "f1": 0.24260355029585798,
+        "test_reports": 138
+      },
+      "Ground Excursion Runway": {
+        "threshold": 0.5129583477973938,
+        "f1": 0.7960526315789473,
+        "test_reports": 145
+      },
+      "Ground Incursion Runway": {
+        "threshold": 0.5040773153305054,
+        "f1": 0.5897435897435898,
+        "test_reports": 122
+      },
+      "Ground Incursion Taxiway": {
+        "threshold": 0.25776079297065735,
+        "f1": 0.6086956521739131,
+        "test_reports": 94
+      },
+      "Inflight Event / Encounter CFTT / CFIT": {
+        "threshold": 0.3886999487876892,
+        "f1": 0.8868120456905504,
+        "test_reports": 513
+      },
+      "Inflight Event / Encounter Fuel Issue": {
+        "threshold": 0.5943374037742615,
+        "f1": 0.7457627118644068,
+        "test_reports": 119
+      },
+      "Inflight Event / Encounter Loss Of Aircraft Control": {
+        "threshold": 0.3453770577907562,
+        "f1": 0.3684210526315789,
+        "test_reports": 163
+      },
+      "Inflight Event / Encounter Other / Unknown": {
+        "threshold": 0.2698417901992798,
+        "f1": 0.112,
+        "test_reports": 59
+      },
+      "Inflight Event / Encounter Unstabilized Approach": {
+        "threshold": 0.19620472192764282,
+        "f1": 0.4930747922437673,
+        "test_reports": 145
+      },
+      "Inflight Event / Encounter Wake Vortex Encounter": {
+        "threshold": 0.6585196852684021,
+        "f1": 0.9106382978723404,
+        "test_reports": 116
+      },
+      "Inflight Event / Encounter Weather / Turbulence": {
+        "threshold": 0.3044777810573578,
+        "f1": 0.7156862745098039,
+        "test_reports": 400
+      }
+    }
+  },
+  {
+    "model": "distilroberta-base (10 epochs)",
+    "text": "narrative",
+    "seed": 2,
+    "n_train": 37596,
+    "truncated_share": 0.24811150122353443,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.23667154541040988,
+        "val_macro_f1": 0.45543169251835774,
+        "seconds": 111
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.11910278943307856,
+        "val_macro_f1": 0.571874856088925,
+        "seconds": 124
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.10236492829119906,
+        "val_macro_f1": 0.5995514252592814,
+        "seconds": 103
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.09330037911838673,
+        "val_macro_f1": 0.6146178659389951,
+        "seconds": 106
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.08660028656667217,
+        "val_macro_f1": 0.6177271731543185,
+        "seconds": 90
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.0808132650925124,
+        "val_macro_f1": 0.6174985402750345,
+        "seconds": 94
+      },
+      {
+        "epoch": 7,
+        "train_loss": 0.07577760466552795,
+        "val_macro_f1": 0.6203627700742035,
+        "seconds": 104
+      },
+      {
+        "epoch": 8,
+        "train_loss": 0.07156769235717489,
+        "val_macro_f1": 0.6215878754939588,
+        "seconds": 101
+      },
+      {
+        "epoch": 9,
+        "train_loss": 0.06813959336106447,
+        "val_macro_f1": 0.6202218003743084,
+        "seconds": 106
+      },
+      {
+        "epoch": 10,
+        "train_loss": 0.06576687330498975,
+        "val_macro_f1": 0.6210789685651399,
+        "seconds": 110
+      }
+    ],
+    "epochs": 10,
+    "lr": 2e-05,
+    "batch": 16,
+    "max_length": 512,
+    "limit": null,
+    "device": "NVIDIA GeForce RTX 5090",
+    "n_test": 5133,
+    "temperature": 1.1176822100414305,
+    "calibration_error_before": 0.02010183926050919,
+    "calibration_error_after": 0.014784470999764609,
+    "test": {
+      "macro_f1": 0.5749008471679261,
+      "micro_f1": 0.6519310835053989,
+      "macro_auc": 0.9221731265263081,
+      "macro_ap": 0.6044798182607212
+    },
+    "test_macro_f1_interval": [
+      0.5648471619125385,
+      0.5837004915829014
+    ],
+    "test_with_0.5": {
+      "macro_f1": 0.5126194870810643,
+      "micro_f1": 0.6027947317699968,
+      "macro_auc": 0.9221731265263081,
+      "macro_ap": 0.6044798182607212
+    },
+    "per_label": {
+      "ATC Issue All Types": {
+        "threshold": 0.2901390790939331,
+        "f1": 0.7192285876347135,
+        "test_reports": 858
+      },
+      "Aircraft Equipment Problem Critical": {
+        "threshold": 0.1872648447751999,
+        "f1": 0.7528133488552581,
+        "test_reports": 1289
+      },
+      "Aircraft Equipment Problem Less Severe": {
+        "threshold": 0.3702293038368225,
+        "f1": 0.5371085371085371,
+        "test_reports": 923
+      },
+      "Airspace Violation All Types": {
+        "threshold": 0.45664069056510925,
+        "f1": 0.537467700258398,
+        "test_reports": 239
+      },
+      "Conflict Airborne Conflict": {
+        "threshold": 0.36697572469711304,
+        "f1": 0.5472837022132797,
+        "test_reports": 212
+      },
+      "Conflict Ground Conflict, Critical": {
+        "threshold": 0.2335658222436905,
+        "f1": 0.7870036101083032,
+        "test_reports": 276
+      },
+      "Conflict Ground Conflict, Less Severe": {
+        "threshold": 0.2298329621553421,
+        "f1": 0.1926605504587156,
+        "test_reports": 62
+      },
+      "Conflict NMAC": {
+        "threshold": 0.21532289683818817,
+        "f1": 0.87511071744907,
+        "test_reports": 561
+      },
+      "Deviation - Altitude Crossing Restriction Not Met": {
+        "threshold": 0.3694147765636444,
+        "f1": 0.6163522012578616,
+        "test_reports": 89
+      },
+      "Deviation - Altitude Excursion From Assigned Altitude": {
+        "threshold": 0.20488420128822327,
+        "f1": 0.5006016847172082,
+        "test_reports": 352
+      },
+      "Deviation - Altitude Overshoot": {
+        "threshold": 0.34771645069122314,
+        "f1": 0.5333333333333333,
+        "test_reports": 164
+      },
+      "Deviation - Speed All Types": {
+        "threshold": 0.6297707557678223,
+        "f1": 0.43349753694581283,
+        "test_reports": 144
+      },
+      "Deviation - Track / Heading All Types": {
+        "threshold": 0.6475123763084412,
+        "f1": 0.5569176882661997,
+        "test_reports": 362
+      },
+      "Deviation / Discrepancy - Procedural Clearance": {
+        "threshold": 0.4160498380661011,
+        "f1": 0.5663474692202463,
+        "test_reports": 1333
+      },
+      "Deviation / Discrepancy - Procedural FAR": {
+        "threshold": 0.2298329621553421,
+        "f1": 0.36270939548434084,
+        "test_reports": 935
+      },
+      "Deviation / Discrepancy - Procedural Hazardous Material Violation": {
+        "threshold": 0.4718517065048218,
+        "f1": 0.9269311064718163,
+        "test_reports": 252
+      },
+      "Deviation / Discrepancy - Procedural MEL / CDL": {
+        "threshold": 0.39457249641418457,
+        "f1": 0.582010582010582,
+        "test_reports": 119
+      },
+      "Deviation / Discrepancy - Procedural Maintenance": {
+        "threshold": 0.1698472797870636,
+        "f1": 0.6445182724252492,
+        "test_reports": 353
+      },
+      "Deviation / Discrepancy - Procedural Other / Unknown": {
+        "threshold": 0.04239112138748169,
+        "f1": 0.024193548387096774,
+        "test_reports": 18
+      },
+      "Deviation / Discrepancy - Procedural Published Material / Policy": {
+        "threshold": 0.23231683671474457,
+        "f1": 0.7329874885566067,
+        "test_reports": 3260
+      },
+      "Deviation / Discrepancy - Procedural Weight And Balance": {
+        "threshold": 0.2528562843799591,
+        "f1": 0.37373737373737376,
+        "test_reports": 138
+      },
+      "Flight Deck / Cabin / Aircraft Event Illness / Injury": {
+        "threshold": 0.2901390790939331,
+        "f1": 0.625,
+        "test_reports": 122
+      },
+      "Flight Deck / Cabin / Aircraft Event Other / Unknown": {
+        "threshold": 0.25022435188293457,
+        "f1": 0.1895734597156398,
+        "test_reports": 86
+      },
+      "Flight Deck / Cabin / Aircraft Event Smoke / Fire / Fumes / Odor": {
+        "threshold": 0.5750080347061157,
+        "f1": 0.923943661971831,
+        "test_reports": 354
+      },
+      "Ground Event / Encounter Ground Strike - Aircraft": {
+        "threshold": 0.1959247589111328,
+        "f1": 0.5945945945945946,
+        "test_reports": 99
+      },
+      "Ground Event / Encounter Loss Of Aircraft Control": {
+        "threshold": 0.13478274643421173,
+        "f1": 0.781981981981982,
+        "test_reports": 285
+      },
+      "Ground Event / Encounter Object": {
+        "threshold": 0.24243870377540588,
+        "f1": 0.4881889763779528,
+        "test_reports": 55
+      },
+      "Ground Event / Encounter Other / Unknown": {
+        "threshold": 0.20602524280548096,
+        "f1": 0.22085889570552147,
+        "test_reports": 138
+      },
+      "Ground Excursion Runway": {
+        "threshold": 0.3792368471622467,
+        "f1": 0.7706422018348624,
+        "test_reports": 145
+      },
+      "Ground Incursion Runway": {
+        "threshold": 0.2973896861076355,
+        "f1": 0.5945945945945946,
+        "test_reports": 122
+      },
+      "Ground Incursion Taxiway": {
+        "threshold": 0.4939660131931305,
+        "f1": 0.5098039215686274,
+        "test_reports": 94
+      },
+      "Inflight Event / Encounter CFTT / CFIT": {
+        "threshold": 0.5115203857421875,
+        "f1": 0.8656716417910447,
+        "test_reports": 513
+      },
+      "Inflight Event / Encounter Fuel Issue": {
+        "threshold": 0.17483216524124146,
+        "f1": 0.7575757575757576,
+        "test_reports": 119
+      },
+      "Inflight Event / Encounter Loss Of Aircraft Control": {
+        "threshold": 0.34140220284461975,
+        "f1": 0.4444444444444444,
+        "test_reports": 163
+      },
+      "Inflight Event / Encounter Other / Unknown": {
+        "threshold": 0.296659916639328,
+        "f1": 0.11428571428571428,
+        "test_reports": 59
+      },
+      "Inflight Event / Encounter Unstabilized Approach": {
+        "threshold": 0.37759268283843994,
+        "f1": 0.5289855072463768,
+        "test_reports": 145
+      },
+      "Inflight Event / Encounter Wake Vortex Encounter": {
+        "threshold": 0.7240434288978577,
+        "f1": 0.9276595744680851,
+        "test_reports": 116
+      },
+      "Inflight Event / Encounter Weather / Turbulence": {
+        "threshold": 0.27875852584838867,
+        "f1": 0.7056128293241696,
+        "test_reports": 400
+      }
+    }
+  },
+  {
+    "model": "distilroberta-base",
+    "text": "narrative",
+    "seed": 0,
+    "n_train": 37596,
+    "truncated_share": 0.24811150122353443,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.19070315071242921,
+        "val_macro_f1": 0.5363480514894947,
+        "seconds": 112
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.11212228518534213,
+        "val_macro_f1": 0.5856614999663495,
+        "seconds": 130
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.10094800855885161,
+        "val_macro_f1": 0.5919185840497876,
+        "seconds": 136
+      }
+    ],
+    "epochs": 3,
+    "lr": 2e-05,
+    "batch": 16,
+    "max_length": 512,
+    "limit": null,
+    "device": "NVIDIA GeForce RTX 5090",
+    "n_test": 5133,
+    "temperature": 0.9062010639072897,
+    "calibration_error_before": 0.015094724542669502,
+    "calibration_error_after": 0.01951792292742538,
+    "test": {
+      "macro_f1": 0.5442095166331008,
+      "micro_f1": 0.6016965246565804,
+      "macro_auc": 0.9135786422474488,
+      "macro_ap": 0.5711167167412317
+    },
+    "test_macro_f1_interval": [
+      0.5345938888410243,
+      0.5530077496177871
+    ],
+    "test_with_0.5": {
+      "macro_f1": 0.4071944283119584,
+      "micro_f1": 0.5532695583802909,
+      "macro_auc": 0.9135786422474488,
+      "macro_ap": 0.5711167167412317
+    },
+    "per_label": {
+      "ATC Issue All Types": {
+        "threshold": 0.2774896025657654,
+        "f1": 0.7089593767390094,
+        "test_reports": 858
+      },
+      "Aircraft Equipment Problem Critical": {
+        "threshold": 0.27148085832595825,
+        "f1": 0.7671770710639969,
+        "test_reports": 1289
+      },
+      "Aircraft Equipment Problem Less Severe": {
+        "threshold": 0.32552671432495117,
+        "f1": 0.5148683092608326,
+        "test_reports": 923
+      },
+      "Airspace Violation All Types": {
+        "threshold": 0.30414626002311707,
+        "f1": 0.5714285714285714,
+        "test_reports": 239
+      },
+      "Conflict Airborne Conflict": {
+        "threshold": 0.34570661187171936,
+        "f1": 0.4066193853427896,
+        "test_reports": 212
+      },
+      "Conflict Ground Conflict, Critical": {
+        "threshold": 0.2426891326904297,
+        "f1": 0.7885714285714286,
+        "test_reports": 276
+      },
+      "Conflict Ground Conflict, Less Severe": {
+        "threshold": 0.14373862743377686,
+        "f1": 0.1568627450980392,
+        "test_reports": 62
+      },
+      "Conflict NMAC": {
+        "threshold": 0.41934844851493835,
+        "f1": 0.8587155963302753,
+        "test_reports": 561
+      },
+      "Deviation - Altitude Crossing Restriction Not Met": {
+        "threshold": 0.39284515380859375,
+        "f1": 0.5594405594405595,
+        "test_reports": 89
+      },
+      "Deviation - Altitude Excursion From Assigned Altitude": {
+        "threshold": 0.18113121390342712,
+        "f1": 0.46070460704607047,
+        "test_reports": 352
+      },
+      "Deviation - Altitude Overshoot": {
+        "threshold": 0.24427714943885803,
+        "f1": 0.4879725085910653,
+        "test_reports": 164
+      },
+      "Deviation - Speed All Types": {
+        "threshold": 0.16509772837162018,
+        "f1": 0.577922077922078,
+        "test_reports": 144
+      },
+      "Deviation - Track / Heading All Types": {
+        "threshold": 0.2996040880680084,
+        "f1": 0.5704809286898839,
+        "test_reports": 362
+      },
+      "Deviation / Discrepancy - Procedural Clearance": {
+        "threshold": 0.3142736256122589,
+        "f1": 0.5701438848920863,
+        "test_reports": 1333
+      },
+      "Deviation / Discrepancy - Procedural FAR": {
+        "threshold": 0.21677634119987488,
+        "f1": 0.2779605263157895,
+        "test_reports": 935
+      },
+      "Deviation / Discrepancy - Procedural Hazardous Material Violation": {
+        "threshold": 0.22719745337963104,
+        "f1": 0.91701244813278,
+        "test_reports": 252
+      },
+      "Deviation / Discrepancy - Procedural MEL / CDL": {
+        "threshold": 0.28357961773872375,
+        "f1": 0.518918918918919,
+        "test_reports": 119
+      },
+      "Deviation / Discrepancy - Procedural Maintenance": {
+        "threshold": 0.14695127308368683,
+        "f1": 0.6335616438356164,
+        "test_reports": 353
+      },
+      "Deviation / Discrepancy - Procedural Other / Unknown": {
+        "threshold": 0.00850231759250164,
+        "f1": 0.012441679626749611,
+        "test_reports": 18
+      },
+      "Deviation / Discrepancy - Procedural Published Material / Policy": {
+        "threshold": 0.2038922756910324,
+        "f1": 0.7454974904044878,
+        "test_reports": 3260
+      },
+      "Deviation / Discrepancy - Procedural Weight And Balance": {
+        "threshold": 0.25476962327957153,
+        "f1": 0.4793388429752066,
+        "test_reports": 138
+      },
+      "Flight Deck / Cabin / Aircraft Event Illness / Injury": {
+        "threshold": 0.22119970619678497,
+        "f1": 0.6612903225806451,
+        "test_reports": 122
+      },
+      "Flight Deck / Cabin / Aircraft Event Other / Unknown": {
+        "threshold": 0.06461219489574432,
+        "f1": 0.17543859649122806,
+        "test_reports": 86
+      },
+      "Flight Deck / Cabin / Aircraft Event Smoke / Fire / Fumes / Odor": {
+        "threshold": 0.47268199920654297,
+        "f1": 0.9151599443671766,
+        "test_reports": 354
+      },
+      "Ground Event / Encounter Ground Strike - Aircraft": {
+        "threshold": 0.06056695058941841,
+        "f1": 0.42053789731051344,
+        "test_reports": 99
+      },
+      "Ground Event / Encounter Loss Of Aircraft Control": {
+        "threshold": 0.13445039093494415,
+        "f1": 0.7639639639639639,
+        "test_reports": 285
+      },
+      "Ground Event / Encounter Object": {
+        "threshold": 0.132456436753273,
+        "f1": 0.3368421052631579,
+        "test_reports": 55
+      },
+      "Ground Event / Encounter Other / Unknown": {
+        "threshold": 0.15355470776557922,
+        "f1": 0.23699421965317918,
+        "test_reports": 138
+      },
+      "Ground Excursion Runway": {
+        "threshold": 0.4415370225906372,
+        "f1": 0.6970684039087948,
+        "test_reports": 145
+      },
+      "Ground Incursion Runway": {
+        "threshold": 0.36146849393844604,
+        "f1": 0.463519313304721,
+        "test_reports": 122
+      },
+      "Ground Incursion Taxiway": {
+        "threshold": 0.2942051589488983,
+        "f1": 0.5128205128205128,
+        "test_reports": 94
+      },
+      "Inflight Event / Encounter CFTT / CFIT": {
+        "threshold": 0.27576449513435364,
+        "f1": 0.8803329864724245,
+        "test_reports": 513
+      },
+      "Inflight Event / Encounter Fuel Issue": {
+        "threshold": 0.21097858250141144,
+        "f1": 0.7084870848708487,
+        "test_reports": 119
+      },
+      "Inflight Event / Encounter Loss Of Aircraft Control": {
+        "threshold": 0.2996040880680084,
+        "f1": 0.20253164556962025,
+        "test_reports": 163
+      },
+      "Inflight Event / Encounter Other / Unknown": {
+        "threshold": 0.048203494399785995,
+        "f1": 0.06,
+        "test_reports": 59
+      },
+      "Inflight Event / Encounter Unstabilized Approach": {
+        "threshold": 0.21386316418647766,
+        "f1": 0.4785714285714286,
+        "test_reports": 145
+      },
+      "Inflight Event / Encounter Wake Vortex Encounter": {
+        "threshold": 0.698583722114563,
+        "f1": 0.8869565217391304,
+        "test_reports": 116
+      },
+      "Inflight Event / Encounter Weather / Turbulence": {
+        "threshold": 0.29152706265449524,
+        "f1": 0.6948480845442536,
+        "test_reports": 400
+      }
+    }
+  },
+  {
+    "model": "distilroberta-base",
+    "text": "narrative",
+    "seed": 1,
+    "n_train": 37596,
+    "truncated_share": 0.24811150122353443,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.19200580496737296,
+        "val_macro_f1": 0.5190945238122283,
+        "seconds": 128
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.11312414169470046,
+        "val_macro_f1": 0.576495130434584,
+        "seconds": 118
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.10191536330162211,
+        "val_macro_f1": 0.587010624619063,
+        "seconds": 121
+      }
+    ],
+    "epochs": 3,
+    "lr": 2e-05,
+    "batch": 16,
+    "max_length": 512,
+    "limit": null,
+    "device": "NVIDIA GeForce RTX 5090",
+    "n_test": 5133,
+    "temperature": 0.9106074236912882,
+    "calibration_error_before": 0.015157175960491223,
+    "calibration_error_after": 0.019376015336459745,
+    "test": {
+      "macro_f1": 0.549459652677734,
+      "micro_f1": 0.6370249507104494,
+      "macro_auc": 0.9123855794427597,
+      "macro_ap": 0.5698361597168876
+    },
+    "test_macro_f1_interval": [
+      0.5398667249917752,
+      0.5577635217311471
+    ],
+    "test_with_0.5": {
+      "macro_f1": 0.41200933939830314,
+      "micro_f1": 0.5541106650375284,
+      "macro_auc": 0.9123855794427597,
+      "macro_ap": 0.5698361597168876
+    },
+    "per_label": {
+      "ATC Issue All Types": {
+        "threshold": 0.23434048891067505,
+        "f1": 0.7096081588835212,
+        "test_reports": 858
+      },
+      "Aircraft Equipment Problem Critical": {
+        "threshold": 0.33293628692626953,
+        "f1": 0.7534807534807535,
+        "test_reports": 1289
+      },
+      "Aircraft Equipment Problem Less Severe": {
+        "threshold": 0.3086438477039337,
+        "f1": 0.5389025389025389,
+        "test_reports": 923
+      },
+      "Airspace Violation All Types": {
+        "threshold": 0.28975972533226013,
+        "f1": 0.5852417302798982,
+        "test_reports": 239
+      },
+      "Conflict Airborne Conflict": {
+        "threshold": 0.4000207781791687,
+        "f1": 0.41445783132530123,
+        "test_reports": 212
+      },
+      "Conflict Ground Conflict, Critical": {
+        "threshold": 0.33293628692626953,
+        "f1": 0.7443762781186094,
+        "test_reports": 276
+      },
+      "Conflict Ground Conflict, Less Severe": {
+        "threshold": 0.178412526845932,
+        "f1": 0.1568627450980392,
+        "test_reports": 62
+      },
+      "Conflict NMAC": {
+        "threshold": 0.35421544313430786,
+        "f1": 0.8438356164383561,
+        "test_reports": 561
+      },
+      "Deviation - Altitude Crossing Restriction Not Met": {
+        "threshold": 0.3396383225917816,
+        "f1": 0.593103448275862,
+        "test_reports": 89
+      },
+      "Deviation - Altitude Excursion From Assigned Altitude": {
+        "threshold": 0.178412526845932,
+        "f1": 0.47354497354497355,
+        "test_reports": 352
+      },
+      "Deviation - Altitude Overshoot": {
+        "threshold": 0.1591707468032837,
+        "f1": 0.5454545454545454,
+        "test_reports": 164
+      },
+      "Deviation - Speed All Types": {
+        "threshold": 0.30136948823928833,
+        "f1": 0.536,
+        "test_reports": 144
+      },
+      "Deviation - Track / Heading All Types": {
+        "threshold": 0.2732776999473572,
+        "f1": 0.5771604938271605,
+        "test_reports": 362
+      },
+      "Deviation / Discrepancy - Procedural Clearance": {
+        "threshold": 0.3512772023677826,
+        "f1": 0.5525219805645535,
+        "test_reports": 1333
+      },
+      "Deviation / Discrepancy - Procedural FAR": {
+        "threshold": 0.18478740751743317,
+        "f1": 0.2951082598235766,
+        "test_reports": 935
+      },
+      "Deviation / Discrepancy - Procedural Hazardous Material Violation": {
+        "threshold": 0.40569645166397095,
+        "f1": 0.9008620689655172,
+        "test_reports": 252
+      },
+      "Deviation / Discrepancy - Procedural MEL / CDL": {
+        "threshold": 0.2792815864086151,
+        "f1": 0.5136612021857924,
+        "test_reports": 119
+      },
+      "Deviation / Discrepancy - Procedural Maintenance": {
+        "threshold": 0.09553829580545425,
+        "f1": 0.6276422764227643,
+        "test_reports": 353
+      },
+      "Deviation / Discrepancy - Procedural Other / Unknown": {
+        "threshold": 0.02027454972267151,
+        "f1": 0.039603960396039604,
+        "test_reports": 18
+      },
+      "Deviation / Discrepancy - Procedural Published Material / Policy": {
+        "threshold": 0.2312757968902588,
+        "f1": 0.7251192124288571,
+        "test_reports": 3260
+      },
+      "Deviation / Discrepancy - Procedural Weight And Balance": {
+        "threshold": 0.2077745497226715,
+        "f1": 0.49814126394052044,
+        "test_reports": 138
+      },
+      "Flight Deck / Cabin / Aircraft Event Illness / Injury": {
+        "threshold": 0.2541273236274719,
+        "f1": 0.6535433070866141,
+        "test_reports": 122
+      },
+      "Flight Deck / Cabin / Aircraft Event Other / Unknown": {
+        "threshold": 0.1024220660328865,
+        "f1": 0.14893617021276595,
+        "test_reports": 86
+      },
+      "Flight Deck / Cabin / Aircraft Event Smoke / Fire / Fumes / Odor": {
+        "threshold": 0.5430583953857422,
+        "f1": 0.9187675070028011,
+        "test_reports": 354
+      },
+      "Ground Event / Encounter Ground Strike - Aircraft": {
+        "threshold": 0.1591707468032837,
+        "f1": 0.4634146341463415,
+        "test_reports": 99
+      },
+      "Ground Event / Encounter Loss Of Aircraft Control": {
+        "threshold": 0.20356976985931396,
+        "f1": 0.7523992322456814,
+        "test_reports": 285
+      },
+      "Ground Event / Encounter Object": {
+        "threshold": 0.11751580238342285,
+        "f1": 0.3070539419087137,
+        "test_reports": 55
+      },
+      "Ground Event / Encounter Other / Unknown": {
+        "threshold": 0.1900130808353424,
+        "f1": 0.2191780821917808,
+        "test_reports": 138
+      },
+      "Ground Excursion Runway": {
+        "threshold": 0.45029670000076294,
+        "f1": 0.7189542483660131,
+        "test_reports": 145
+      },
+      "Ground Incursion Runway": {
+        "threshold": 0.3791123330593109,
+        "f1": 0.5040650406504065,
+        "test_reports": 122
+      },
+      "Ground Incursion Taxiway": {
+        "threshold": 0.22373725473880768,
+        "f1": 0.5274725274725275,
+        "test_reports": 94
+      },
+      "Inflight Event / Encounter CFTT / CFIT": {
+        "threshold": 0.22225071489810944,
+        "f1": 0.8837209302325582,
+        "test_reports": 513
+      },
+      "Inflight Event / Encounter Fuel Issue": {
+        "threshold": 0.3984774947166443,
+        "f1": 0.7563025210084033,
+        "test_reports": 119
+      },
+      "Inflight Event / Encounter Loss Of Aircraft Control": {
+        "threshold": 0.24687910079956055,
+        "f1": 0.29721362229102166,
+        "test_reports": 163
+      },
+      "Inflight Event / Encounter Other / Unknown": {
+        "threshold": 0.07084168493747711,
+        "f1": 0.016260162601626018,
+        "test_reports": 59
+      },
+      "Inflight Event / Encounter Unstabilized Approach": {
+        "threshold": 0.19942869246006012,
+        "f1": 0.4768211920529801,
+        "test_reports": 145
+      },
+      "Inflight Event / Encounter Wake Vortex Encounter": {
+        "threshold": 0.2933036983013153,
+        "f1": 0.9090909090909091,
+        "test_reports": 116
+      },
+      "Inflight Event / Encounter Weather / Turbulence": {
+        "threshold": 0.2149241417646408,
+        "f1": 0.7015834348355664,
+        "test_reports": 400
+      }
+    }
+  },
+  {
+    "model": "distilroberta-base",
+    "text": "narrative",
+    "seed": 2,
+    "n_train": 37596,
+    "truncated_share": 0.24811150122353443,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.19216946229655693,
+        "val_macro_f1": 0.5240508544789663,
+        "seconds": 135
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.1129590119421482,
+        "val_macro_f1": 0.5760969029153388,
+        "seconds": 131
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.10190262049119524,
+        "val_macro_f1": 0.5928269050510145,
+        "seconds": 120
+      }
+    ],
+    "epochs": 3,
+    "lr": 2e-05,
+    "batch": 16,
+    "max_length": 512,
+    "limit": null,
+    "device": "NVIDIA GeForce RTX 5090",
+    "n_test": 5133,
+    "temperature": 0.9082022110552075,
+    "calibration_error_before": 0.01467780082548631,
+    "calibration_error_after": 0.019040146512400383,
+    "test": {
+      "macro_f1": 0.5437637825221108,
+      "micro_f1": 0.6248555104197628,
+      "macro_auc": 0.9110636849342612,
+      "macro_ap": 0.5663809831058411
+    },
+    "test_macro_f1_interval": [
+      0.5349053964741252,
+      0.5523067437873894
+    ],
+    "test_with_0.5": {
+      "macro_f1": 0.4058332941791594,
+      "micro_f1": 0.5517662450937636,
+      "macro_auc": 0.9110636849342612,
+      "macro_ap": 0.5663809831058411
+    },
+    "per_label": {
+      "ATC Issue All Types": {
+        "threshold": 0.277050256729126,
+        "f1": 0.701098901098901,
+        "test_reports": 858
+      },
+      "Aircraft Equipment Problem Critical": {
+        "threshold": 0.326824814081192,
+        "f1": 0.7524752475247525,
+        "test_reports": 1289
+      },
+      "Aircraft Equipment Problem Less Severe": {
+        "threshold": 0.3063572347164154,
+        "f1": 0.5268085106382979,
+        "test_reports": 923
+      },
+      "Airspace Violation All Types": {
+        "threshold": 0.18549217283725739,
+        "f1": 0.5681818181818182,
+        "test_reports": 239
+      },
+      "Conflict Airborne Conflict": {
+        "threshold": 0.43848520517349243,
+        "f1": 0.4282115869017632,
+        "test_reports": 212
+      },
+      "Conflict Ground Conflict, Critical": {
+        "threshold": 0.20159658789634705,
+        "f1": 0.7759562841530054,
+        "test_reports": 276
+      },
+      "Conflict Ground Conflict, Less Severe": {
+        "threshold": 0.24157074093818665,
+        "f1": 0.13973799126637554,
+        "test_reports": 62
+      },
+      "Conflict NMAC": {
+        "threshold": 0.3662385642528534,
+        "f1": 0.8511029411764706,
+        "test_reports": 561
+      },
+      "Deviation - Altitude Crossing Restriction Not Met": {
+        "threshold": 0.32493504881858826,
+        "f1": 0.527027027027027,
+        "test_reports": 89
+      },
+      "Deviation - Altitude Excursion From Assigned Altitude": {
+        "threshold": 0.17039968073368073,
+        "f1": 0.47570332480818417,
+        "test_reports": 352
+      },
+      "Deviation - Altitude Overshoot": {
+        "threshold": 0.19207853078842163,
+        "f1": 0.5295950155763239,
+        "test_reports": 164
+      },
+      "Deviation - Speed All Types": {
+        "threshold": 0.23377838730812073,
+        "f1": 0.5448028673835126,
+        "test_reports": 144
+      },
+      "Deviation - Track / Heading All Types": {
+        "threshold": 0.20298472046852112,
+        "f1": 0.5748502994011976,
+        "test_reports": 362
+      },
+      "Deviation / Discrepancy - Procedural Clearance": {
+        "threshold": 0.3334829807281494,
+        "f1": 0.565018315018315,
+        "test_reports": 1333
+      },
+      "Deviation / Discrepancy - Procedural FAR": {
+        "threshold": 0.17161916196346283,
+        "f1": 0.35141329258976317,
+        "test_reports": 935
+      },
+      "Deviation / Discrepancy - Procedural Hazardous Material Violation": {
+        "threshold": 0.25521889328956604,
+        "f1": 0.9133192389006343,
+        "test_reports": 252
+      },
+      "Deviation / Discrepancy - Procedural MEL / CDL": {
+        "threshold": 0.3193001449108124,
+        "f1": 0.4971751412429379,
+        "test_reports": 119
+      },
+      "Deviation / Discrepancy - Procedural Maintenance": {
+        "threshold": 0.06709082424640656,
+        "f1": 0.6943620178041543,
+        "test_reports": 353
+      },
+      "Deviation / Discrepancy - Procedural Other / Unknown": {
+        "threshold": 0.01228395663201809,
+        "f1": 0.012106537530266344,
+        "test_reports": 18
+      },
+      "Deviation / Discrepancy - Procedural Published Material / Policy": {
+        "threshold": 0.23687422275543213,
+        "f1": 0.7323002127013066,
+        "test_reports": 3260
+      },
+      "Deviation / Discrepancy - Procedural Weight And Balance": {
+        "threshold": 0.2618142366409302,
+        "f1": 0.4075829383886256,
+        "test_reports": 138
+      },
+      "Flight Deck / Cabin / Aircraft Event Illness / Injury": {
+        "threshold": 0.28487008810043335,
+        "f1": 0.6584362139917695,
+        "test_reports": 122
+      },
+      "Flight Deck / Cabin / Aircraft Event Other / Unknown": {
+        "threshold": 0.12147921323776245,
+        "f1": 0.13986013986013987,
+        "test_reports": 86
+      },
+      "Flight Deck / Cabin / Aircraft Event Smoke / Fire / Fumes / Odor": {
+        "threshold": 0.49126434326171875,
+        "f1": 0.912621359223301,
+        "test_reports": 354
+      },
+      "Ground Event / Encounter Ground Strike - Aircraft": {
+        "threshold": 0.12332726269960403,
+        "f1": 0.4450704225352113,
+        "test_reports": 99
+      },
+      "Ground Event / Encounter Loss Of Aircraft Control": {
+        "threshold": 0.15404419600963593,
+        "f1": 0.7714808043875686,
+        "test_reports": 285
+      },
+      "Ground Event / Encounter Object": {
+        "threshold": 0.03209433704614639,
+        "f1": 0.228287841191067,
+        "test_reports": 55
+      },
+      "Ground Event / Encounter Other / Unknown": {
+        "threshold": 0.1551685333251953,
+        "f1": 0.2404692082111437,
+        "test_reports": 138
+      },
+      "Ground Excursion Runway": {
+        "threshold": 0.37678277492523193,
+        "f1": 0.7155425219941349,
+        "test_reports": 145
+      },
+      "Ground Incursion Runway": {
+        "threshold": 0.43293341994285583,
+        "f1": 0.4200913242009132,
+        "test_reports": 122
+      },
+      "Ground Incursion Taxiway": {
+        "threshold": 0.2761896252632141,
+        "f1": 0.5664739884393064,
+        "test_reports": 94
+      },
+      "Inflight Event / Encounter CFTT / CFIT": {
+        "threshold": 0.2618142366409302,
+        "f1": 0.8822314049586777,
+        "test_reports": 513
+      },
+      "Inflight Event / Encounter Fuel Issue": {
+        "threshold": 0.4875697195529938,
+        "f1": 0.7217391304347827,
+        "test_reports": 119
+      },
+      "Inflight Event / Encounter Loss Of Aircraft Control": {
+        "threshold": 0.2839946746826172,
+        "f1": 0.22568093385214008,
+        "test_reports": 163
+      },
+      "Inflight Event / Encounter Other / Unknown": {
+        "threshold": 0.05897282436490059,
+        "f1": 0.034782608695652174,
+        "test_reports": 59
+      },
+      "Inflight Event / Encounter Unstabilized Approach": {
+        "threshold": 0.2114628404378891,
+        "f1": 0.4982456140350877,
+        "test_reports": 145
+      },
+      "Inflight Event / Encounter Wake Vortex Encounter": {
+        "threshold": 0.4075280427932739,
+        "f1": 0.907563025210084,
+        "test_reports": 116
+      },
+      "Inflight Event / Encounter Weather / Turbulence": {
+        "threshold": 0.28224876523017883,
+        "f1": 0.7256176853055917,
+        "test_reports": 400
+      }
+    }
+  },
+  {
+    "model": "microsoft/deberta-v3-base (1024 tokens)",
+    "text": "narrative",
+    "seed": 0,
+    "n_train": 37596,
+    "truncated_share": 0.040749015852750294,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.18905040308516077,
+        "val_macro_f1": 0.5264379532610031,
+        "seconds": 1958
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.11074933024955556,
+        "val_macro_f1": 0.590211830934501,
+        "seconds": 2186
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.09826932480043553,
+        "val_macro_f1": 0.6024816686276466,
+        "seconds": 2329
+      }
+    ],
+    "epochs": 3,
+    "lr": 2e-05,
+    "batch": 16,
+    "max_length": 1024,
+    "limit": null,
+    "device": "NVIDIA GeForce RTX 5090",
+    "n_test": 5133,
+    "temperature": 1.0160662052745602,
+    "calibration_error_before": 0.016560333069095216,
+    "calibration_error_after": 0.01601336167025317,
+    "test": {
+      "macro_f1": 0.5543133632187957,
+      "micro_f1": 0.6403410821236423,
+      "macro_auc": 0.9209078947713787,
+      "macro_ap": 0.5827090837139778
+    },
+    "test_macro_f1_interval": [
+      0.5444979975183762,
+      0.5630129739818082
+    ],
+    "test_with_0.5": {
+      "macro_f1": 0.44376450701666986,
+      "micro_f1": 0.5789562431498188,
+      "macro_auc": 0.9209078947713787,
+      "macro_ap": 0.5827090837139778
+    },
+    "per_label": {
+      "ATC Issue All Types": {
+        "threshold": 0.3912369906902313,
+        "f1": 0.7320799059929495,
+        "test_reports": 858
+      },
+      "Aircraft Equipment Problem Critical": {
+        "threshold": 0.3517688512802124,
+        "f1": 0.7538525614327364,
+        "test_reports": 1289
+      },
+      "Aircraft Equipment Problem Less Severe": {
+        "threshold": 0.3413223922252655,
+        "f1": 0.5398824517212426,
+        "test_reports": 923
+      },
+      "Airspace Violation All Types": {
+        "threshold": 0.5195728540420532,
+        "f1": 0.5183098591549296,
+        "test_reports": 239
+      },
+      "Conflict Airborne Conflict": {
+        "threshold": 0.2261403203010559,
+        "f1": 0.4219554030874786,
+        "test_reports": 212
+      },
+      "Conflict Ground Conflict, Critical": {
+        "threshold": 0.3068195581436157,
+        "f1": 0.8060263653483992,
+        "test_reports": 276
+      },
+      "Conflict Ground Conflict, Less Severe": {
+        "threshold": 0.13195334374904633,
+        "f1": 0.17191977077363896,
+        "test_reports": 62
+      },
+      "Conflict NMAC": {
+        "threshold": 0.4846869111061096,
+        "f1": 0.845724907063197,
+        "test_reports": 561
+      },
+      "Deviation - Altitude Crossing Restriction Not Met": {
+        "threshold": 0.3092779517173767,
+        "f1": 0.4868421052631579,
+        "test_reports": 89
+      },
+      "Deviation - Altitude Excursion From Assigned Altitude": {
+        "threshold": 0.26751744747161865,
+        "f1": 0.44410876132930516,
+        "test_reports": 352
+      },
+      "Deviation - Altitude Overshoot": {
+        "threshold": 0.29389479756355286,
+        "f1": 0.460431654676259,
+        "test_reports": 164
+      },
+      "Deviation - Speed All Types": {
+        "threshold": 0.4078368544578552,
+        "f1": 0.5022026431718062,
+        "test_reports": 144
+      },
+      "Deviation - Track / Heading All Types": {
+        "threshold": 0.3068195581436157,
+        "f1": 0.5955414012738853,
+        "test_reports": 362
+      },
+      "Deviation / Discrepancy - Procedural Clearance": {
+        "threshold": 0.3344419598579407,
+        "f1": 0.5761648745519713,
+        "test_reports": 1333
+      },
+      "Deviation / Discrepancy - Procedural FAR": {
+        "threshold": 0.15862348675727844,
+        "f1": 0.3994546693933197,
+        "test_reports": 935
+      },
+      "Deviation / Discrepancy - Procedural Hazardous Material Violation": {
+        "threshold": 0.6331877708435059,
+        "f1": 0.9125799573560768,
+        "test_reports": 252
+      },
+      "Deviation / Discrepancy - Procedural MEL / CDL": {
+        "threshold": 0.23431561887264252,
+        "f1": 0.5699481865284974,
+        "test_reports": 119
+      },
+      "Deviation / Discrepancy - Procedural Maintenance": {
+        "threshold": 0.10405951738357544,
+        "f1": 0.7018072289156626,
+        "test_reports": 353
+      },
+      "Deviation / Discrepancy - Procedural Other / Unknown": {
+        "threshold": 0.021916614845395088,
+        "f1": 0.0273972602739726,
+        "test_reports": 18
+      },
+      "Deviation / Discrepancy - Procedural Published Material / Policy": {
+        "threshold": 0.25272250175476074,
+        "f1": 0.7344252257768253,
+        "test_reports": 3260
+      },
+      "Deviation / Discrepancy - Procedural Weight And Balance": {
+        "threshold": 0.38075917959213257,
+        "f1": 0.37254901960784315,
+        "test_reports": 138
+      },
+      "Flight Deck / Cabin / Aircraft Event Illness / Injury": {
+        "threshold": 0.1735232174396515,
+        "f1": 0.6275862068965518,
+        "test_reports": 122
+      },
+      "Flight Deck / Cabin / Aircraft Event Other / Unknown": {
+        "threshold": 0.1648779809474945,
+        "f1": 0.16580310880829016,
+        "test_reports": 86
+      },
+      "Flight Deck / Cabin / Aircraft Event Smoke / Fire / Fumes / Odor": {
+        "threshold": 0.6037155985832214,
+        "f1": 0.9245810055865922,
+        "test_reports": 354
+      },
+      "Ground Event / Encounter Ground Strike - Aircraft": {
+        "threshold": 0.2556377351284027,
+        "f1": 0.4701492537313433,
+        "test_reports": 99
+      },
+      "Ground Event / Encounter Loss Of Aircraft Control": {
+        "threshold": 0.13461796939373016,
+        "f1": 0.7703180212014135,
+        "test_reports": 285
+      },
+      "Ground Event / Encounter Object": {
+        "threshold": 0.20659568905830383,
+        "f1": 0.3221476510067114,
+        "test_reports": 55
+      },
+      "Ground Event / Encounter Other / Unknown": {
+        "threshold": 0.2571035921573639,
+        "f1": 0.20477815699658702,
+        "test_reports": 138
+      },
+      "Ground Excursion Runway": {
+        "threshold": 0.5564642548561096,
+        "f1": 0.7508532423208191,
+        "test_reports": 145
+      },
+      "Ground Incursion Runway": {
+        "threshold": 0.3739844858646393,
+        "f1": 0.46886446886446886,
+        "test_reports": 122
+      },
+      "Ground Incursion Taxiway": {
+        "threshold": 0.35089272260665894,
+        "f1": 0.5780346820809249,
+        "test_reports": 94
+      },
+      "Inflight Event / Encounter CFTT / CFIT": {
+        "threshold": 0.47359374165534973,
+        "f1": 0.873269435569755,
+        "test_reports": 513
+      },
+      "Inflight Event / Encounter Fuel Issue": {
+        "threshold": 0.3912369906902313,
+        "f1": 0.775,
+        "test_reports": 119
+      },
+      "Inflight Event / Encounter Loss Of Aircraft Control": {
+        "threshold": 0.35881364345550537,
+        "f1": 0.2918454935622318,
+        "test_reports": 163
+      },
+      "Inflight Event / Encounter Other / Unknown": {
+        "threshold": 0.12339276075363159,
+        "f1": 0.125,
+        "test_reports": 59
+      },
+      "Inflight Event / Encounter Unstabilized Approach": {
+        "threshold": 0.23708586394786835,
+        "f1": 0.5142857142857142,
+        "test_reports": 145
+      },
+      "Inflight Event / Encounter Wake Vortex Encounter": {
+        "threshold": 0.35001760721206665,
+        "f1": 0.9159663865546218,
+        "test_reports": 116
+      },
+      "Inflight Event / Encounter Weather / Turbulence": {
+        "threshold": 0.3217306137084961,
+        "f1": 0.7122207621550591,
+        "test_reports": 400
+      }
+    }
+  },
+  {
+    "model": "microsoft/deberta-v3-base (10 epochs)",
+    "text": "narrative",
+    "seed": 0,
+    "n_train": 37596,
+    "truncated_share": 0.2343334397276306,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.22879465102198276,
+        "val_macro_f1": 0.4718479226991916,
+        "seconds": 576
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.11778478915704058,
+        "val_macro_f1": 0.5806724908238617,
+        "seconds": 330
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.10324469498497374,
+        "val_macro_f1": 0.6072604353668197,
+        "seconds": 786
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.09443567089894984,
+        "val_macro_f1": 0.6183714769831901,
+        "seconds": 332
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.08706449204302849,
+        "val_macro_f1": 0.630778278686879,
+        "seconds": 329
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.08042575348723442,
+        "val_macro_f1": 0.6334629417636594,
+        "seconds": 327
+      },
+      {
+        "epoch": 7,
+        "train_loss": 0.07432172582029029,
+        "val_macro_f1": 0.6354560949507063,
+        "seconds": 324
+      },
+      {
+        "epoch": 8,
+        "train_loss": 0.06873425890869916,
+        "val_macro_f1": 0.6342490893943564,
+        "seconds": 317
+      },
+      {
+        "epoch": 9,
+        "train_loss": 0.06387234184256893,
+        "val_macro_f1": 0.6360539247115625,
+        "seconds": 314
+      },
+      {
+        "epoch": 10,
+        "train_loss": 0.06027216438521096,
+        "val_macro_f1": 0.6368059476607474,
+        "seconds": 318
+      }
+    ],
+    "epochs": 10,
+    "lr": 2e-05,
+    "batch": 16,
+    "max_length": 512,
+    "limit": null,
+    "device": "NVIDIA GeForce RTX 5090",
+    "n_test": 5133,
+    "temperature": 1.371269089441278,
+    "calibration_error_before": 0.025930911218742057,
+    "calibration_error_after": 0.012711638884411715,
+    "test": {
+      "macro_f1": 0.5813555819545315,
+      "micro_f1": 0.6530416623874568,
+      "macro_auc": 0.9215103210378741,
+      "macro_ap": 0.6070910109054739
+    },
+    "test_macro_f1_interval": [
+      0.5712607599654516,
+      0.5897255206229854
+    ],
+    "test_with_0.5": {
+      "macro_f1": 0.5458911300430681,
+      "micro_f1": 0.6066230418401745,
+      "macro_auc": 0.9215103210378741,
+      "macro_ap": 0.6070910109054739
+    },
+    "per_label": {
+      "ATC Issue All Types": {
+        "threshold": 0.41294437646865845,
+        "f1": 0.7265110712148414,
+        "test_reports": 858
+      },
+      "Aircraft Equipment Problem Critical": {
+        "threshold": 0.30810075998306274,
+        "f1": 0.7312286689419796,
+        "test_reports": 1289
+      },
+      "Aircraft Equipment Problem Less Severe": {
+        "threshold": 0.3154352605342865,
+        "f1": 0.5406288280930992,
+        "test_reports": 923
+      },
+      "Airspace Violation All Types": {
+        "threshold": 0.4436240494251251,
+        "f1": 0.5526315789473685,
+        "test_reports": 239
+      },
+      "Conflict Airborne Conflict": {
+        "threshold": 0.3988632559776306,
+        "f1": 0.48459958932238195,
+        "test_reports": 212
+      },
+      "Conflict Ground Conflict, Critical": {
+        "threshold": 0.17186760902404785,
+        "f1": 0.8028169014084507,
+        "test_reports": 276
+      },
+      "Conflict Ground Conflict, Less Severe": {
+        "threshold": 0.3954530954360962,
+        "f1": 0.22099447513812154,
+        "test_reports": 62
+      },
+      "Conflict NMAC": {
+        "threshold": 0.2058287411928177,
+        "f1": 0.8672086720867209,
+        "test_reports": 561
+      },
+      "Deviation - Altitude Crossing Restriction Not Met": {
+        "threshold": 0.21337904036045074,
+        "f1": 0.6480446927374302,
+        "test_reports": 89
+      },
+      "Deviation - Altitude Excursion From Assigned Altitude": {
+        "threshold": 0.36195725202560425,
+        "f1": 0.46153846153846156,
+        "test_reports": 352
+      },
+      "Deviation - Altitude Overshoot": {
+        "threshold": 0.4846044182777405,
+        "f1": 0.3983050847457627,
+        "test_reports": 164
+      },
+      "Deviation - Speed All Types": {
+        "threshold": 0.6126893162727356,
+        "f1": 0.5381165919282511,
+        "test_reports": 144
+      },
+      "Deviation - Track / Heading All Types": {
+        "threshold": 0.5535617470741272,
+        "f1": 0.6003316749585407,
+        "test_reports": 362
+      },
+      "Deviation / Discrepancy - Procedural Clearance": {
+        "threshold": 0.37254810333251953,
+        "f1": 0.563431151241535,
+        "test_reports": 1333
+      },
+      "Deviation / Discrepancy - Procedural FAR": {
+        "threshold": 0.3142063319683075,
+        "f1": 0.33539412673879443,
+        "test_reports": 935
+      },
+      "Deviation / Discrepancy - Procedural Hazardous Material Violation": {
+        "threshold": 0.3913743495941162,
+        "f1": 0.9285714285714286,
+        "test_reports": 252
+      },
+      "Deviation / Discrepancy - Procedural MEL / CDL": {
+        "threshold": 0.22707273066043854,
+        "f1": 0.5933014354066986,
+        "test_reports": 119
+      },
+      "Deviation / Discrepancy - Procedural Maintenance": {
+        "threshold": 0.20676161348819733,
+        "f1": 0.6065857885615251,
+        "test_reports": 353
+      },
+      "Deviation / Discrepancy - Procedural Other / Unknown": {
+        "threshold": 0.11394939571619034,
+        "f1": 0.0425531914893617,
+        "test_reports": 18
+      },
+      "Deviation / Discrepancy - Procedural Published Material / Policy": {
+        "threshold": 0.19132691621780396,
+        "f1": 0.753735632183908,
+        "test_reports": 3260
+      },
+      "Deviation / Discrepancy - Procedural Weight And Balance": {
+        "threshold": 0.3405410349369049,
+        "f1": 0.4186046511627907,
+        "test_reports": 138
+      },
+      "Flight Deck / Cabin / Aircraft Event Illness / Injury": {
+        "threshold": 0.2300865352153778,
+        "f1": 0.6618181818181819,
+        "test_reports": 122
+      },
+      "Flight Deck / Cabin / Aircraft Event Other / Unknown": {
+        "threshold": 0.3154352605342865,
+        "f1": 0.15841584158415842,
+        "test_reports": 86
+      },
+      "Flight Deck / Cabin / Aircraft Event Smoke / Fire / Fumes / Odor": {
+        "threshold": 0.4271693527698517,
+        "f1": 0.900976290097629,
+        "test_reports": 354
+      },
+      "Ground Event / Encounter Ground Strike - Aircraft": {
+        "threshold": 0.3259845972061157,
+        "f1": 0.6301369863013698,
+        "test_reports": 99
+      },
+      "Ground Event / Encounter Loss Of Aircraft Control": {
+        "threshold": 0.22507910430431366,
+        "f1": 0.7720588235294118,
+        "test_reports": 285
+      },
+      "Ground Event / Encounter Object": {
+        "threshold": 0.5396196842193604,
+        "f1": 0.6666666666666666,
+        "test_reports": 55
+      },
+      "Ground Event / Encounter Other / Unknown": {
+        "threshold": 0.237227201461792,
+        "f1": 0.27014218009478674,
+        "test_reports": 138
+      },
+      "Ground Excursion Runway": {
+        "threshold": 0.4084630012512207,
+        "f1": 0.8284789644012945,
+        "test_reports": 145
+      },
+      "Ground Incursion Runway": {
+        "threshold": 0.5378499627113342,
+        "f1": 0.6127659574468085,
+        "test_reports": 122
+      },
+      "Ground Incursion Taxiway": {
+        "threshold": 0.5397965312004089,
+        "f1": 0.5766871165644172,
+        "test_reports": 94
+      },
+      "Inflight Event / Encounter CFTT / CFIT": {
+        "threshold": 0.7393516898155212,
+        "f1": 0.7958477508650519,
+        "test_reports": 513
+      },
+      "Inflight Event / Encounter Fuel Issue": {
+        "threshold": 0.3044692277908325,
+        "f1": 0.7452471482889734,
+        "test_reports": 119
+      },
+      "Inflight Event / Encounter Loss Of Aircraft Control": {
+        "threshold": 0.3812446892261505,
+        "f1": 0.4053156146179402,
+        "test_reports": 163
+      },
+      "Inflight Event / Encounter Other / Unknown": {
+        "threshold": 0.38461023569107056,
+        "f1": 0.14285714285714285,
+        "test_reports": 59
+      },
+      "Inflight Event / Encounter Unstabilized Approach": {
+        "threshold": 0.3678988814353943,
+        "f1": 0.4948453608247423,
+        "test_reports": 145
+      },
+      "Inflight Event / Encounter Wake Vortex Encounter": {
+        "threshold": 0.5835986137390137,
+        "f1": 0.9145299145299145,
+        "test_reports": 116
+      },
+      "Inflight Event / Encounter Weather / Turbulence": {
+        "threshold": 0.5362563729286194,
+        "f1": 0.6995884773662552,
+        "test_reports": 400
+      }
+    }
+  },
+  {
+    "model": "microsoft/deberta-v3-base (10 epochs)",
+    "text": "narrative",
+    "seed": 1,
+    "n_train": 37596,
+    "truncated_share": 0.2343334397276306,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.22733975575959428,
+        "val_macro_f1": 0.4575284103951887,
+        "seconds": 306
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.1190905181984318,
+        "val_macro_f1": 0.5797047478105174,
+        "seconds": 304
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.10383331130476708,
+        "val_macro_f1": 0.6019712958634112,
+        "seconds": 309
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.09516481972596746,
+        "val_macro_f1": 0.6177294615740029,
+        "seconds": 307
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.08794275003227782,
+        "val_macro_f1": 0.6266468012202056,
+        "seconds": 309
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.08129926478926172,
+        "val_macro_f1": 0.627861905779137,
+        "seconds": 304
+      },
+      {
+        "epoch": 7,
+        "train_loss": 0.07540312516245436,
+        "val_macro_f1": 0.6352420817632854,
+        "seconds": 303
+      },
+      {
+        "epoch": 8,
+        "train_loss": 0.06997237947472232,
+        "val_macro_f1": 0.6313543051014223,
+        "seconds": 297
+      },
+      {
+        "epoch": 9,
+        "train_loss": 0.06527797434558259,
+        "val_macro_f1": 0.6337607711683905,
+        "seconds": 300
+      },
+      {
+        "epoch": 10,
+        "train_loss": 0.061787685369081954,
+        "val_macro_f1": 0.6321450706409885,
+        "seconds": 304
+      }
+    ],
+    "epochs": 10,
+    "lr": 2e-05,
+    "batch": 16,
+    "max_length": 512,
+    "limit": null,
+    "device": "NVIDIA GeForce RTX 5090",
+    "n_test": 5133,
+    "temperature": 1.2405361113492388,
+    "calibration_error_before": 0.022504106250199947,
+    "calibration_error_after": 0.01341889730473897,
+    "test": {
+      "macro_f1": 0.5825523839121317,
+      "micro_f1": 0.6605318357128358,
+      "macro_auc": 0.9246512485131649,
+      "macro_ap": 0.6122381474373354
+    },
+    "test_macro_f1_interval": [
+      0.5732306524857228,
+      0.5916041677998691
+    ],
+    "test_with_0.5": {
+      "macro_f1": 0.5315776054843249,
+      "micro_f1": 0.5969558722596794,
+      "macro_auc": 0.9246512485131649,
+      "macro_ap": 0.6122381474373354
+    },
+    "per_label": {
+      "ATC Issue All Types": {
+        "threshold": 0.4513474404811859,
+        "f1": 0.7337624341720305,
+        "test_reports": 858
+      },
+      "Aircraft Equipment Problem Critical": {
+        "threshold": 0.2837859094142914,
+        "f1": 0.748974569319114,
+        "test_reports": 1289
+      },
+      "Aircraft Equipment Problem Less Severe": {
+        "threshold": 0.2786938548088074,
+        "f1": 0.546819438956934,
+        "test_reports": 923
+      },
+      "Airspace Violation All Types": {
+        "threshold": 0.5043541789054871,
+        "f1": 0.5185185185185185,
+        "test_reports": 239
+      },
+      "Conflict Airborne Conflict": {
+        "threshold": 0.44667327404022217,
+        "f1": 0.5446428571428571,
+        "test_reports": 212
+      },
+      "Conflict Ground Conflict, Critical": {
+        "threshold": 0.2104005217552185,
+        "f1": 0.8007448789571695,
+        "test_reports": 276
+      },
+      "Conflict Ground Conflict, Less Severe": {
+        "threshold": 0.3960515558719635,
+        "f1": 0.21674876847290642,
+        "test_reports": 62
+      },
+      "Conflict NMAC": {
+        "threshold": 0.39004212617874146,
+        "f1": 0.8769371011850501,
+        "test_reports": 561
+      },
+      "Deviation - Altitude Crossing Restriction Not Met": {
+        "threshold": 0.42962145805358887,
+        "f1": 0.5733333333333334,
+        "test_reports": 89
+      },
+      "Deviation - Altitude Excursion From Assigned Altitude": {
+        "threshold": 0.28506767749786377,
+        "f1": 0.4763231197771588,
+        "test_reports": 352
+      },
+      "Deviation - Altitude Overshoot": {
+        "threshold": 0.37664470076560974,
+        "f1": 0.5148514851485149,
+        "test_reports": 164
+      },
+      "Deviation - Speed All Types": {
+        "threshold": 0.2320878654718399,
+        "f1": 0.5815602836879432,
+        "test_reports": 144
+      },
+      "Deviation - Track / Heading All Types": {
+        "threshold": 0.5355611443519592,
+        "f1": 0.5805369127516778,
+        "test_reports": 362
+      },
+      "Deviation / Discrepancy - Procedural Clearance": {
+        "threshold": 0.24582822620868683,
+        "f1": 0.5908900961136648,
+        "test_reports": 1333
+      },
+      "Deviation / Discrepancy - Procedural FAR": {
+        "threshold": 0.29022929072380066,
+        "f1": 0.3379416282642089,
+        "test_reports": 935
+      },
+      "Deviation / Discrepancy - Procedural Hazardous Material Violation": {
+        "threshold": 0.13867637515068054,
+        "f1": 0.9402061855670103,
+        "test_reports": 252
+      },
+      "Deviation / Discrepancy - Procedural MEL / CDL": {
+        "threshold": 0.3376348912715912,
+        "f1": 0.6073298429319371,
+        "test_reports": 119
+      },
+      "Deviation / Discrepancy - Procedural Maintenance": {
+        "threshold": 0.15115581452846527,
+        "f1": 0.660347551342812,
+        "test_reports": 353
+      },
+      "Deviation / Discrepancy - Procedural Other / Unknown": {
+        "threshold": 0.17979443073272705,
+        "f1": 0.0,
+        "test_reports": 18
+      },
+      "Deviation / Discrepancy - Procedural Published Material / Policy": {
+        "threshold": 0.19218555092811584,
+        "f1": 0.7433835356046206,
+        "test_reports": 3260
+      },
+      "Deviation / Discrepancy - Procedural Weight And Balance": {
+        "threshold": 0.3877970278263092,
+        "f1": 0.4177777777777778,
+        "test_reports": 138
+      },
+      "Flight Deck / Cabin / Aircraft Event Illness / Injury": {
+        "threshold": 0.3468494415283203,
+        "f1": 0.6716981132075471,
+        "test_reports": 122
+      },
+      "Flight Deck / Cabin / Aircraft Event Other / Unknown": {
+        "threshold": 0.20521697402000427,
+        "f1": 0.18032786885245902,
+        "test_reports": 86
+      },
+      "Flight Deck / Cabin / Aircraft Event Smoke / Fire / Fumes / Odor": {
+        "threshold": 0.2298506647348404,
+        "f1": 0.9100817438692098,
+        "test_reports": 354
+      },
+      "Ground Event / Encounter Ground Strike - Aircraft": {
+        "threshold": 0.4184708595275879,
+        "f1": 0.6192893401015228,
+        "test_reports": 99
+      },
+      "Ground Event / Encounter Loss Of Aircraft Control": {
+        "threshold": 0.17158716917037964,
+        "f1": 0.7811934900542495,
+        "test_reports": 285
+      },
+      "Ground Event / Encounter Object": {
+        "threshold": 0.2786938548088074,
+        "f1": 0.5736434108527132,
+        "test_reports": 55
+      },
+      "Ground Event / Encounter Other / Unknown": {
+        "threshold": 0.38257721066474915,
+        "f1": 0.2066869300911854,
+        "test_reports": 138
+      },
+      "Ground Excursion Runway": {
+        "threshold": 0.39004212617874146,
+        "f1": 0.7918088737201365,
+        "test_reports": 145
+      },
+      "Ground Incursion Runway": {
+        "threshold": 0.19414854049682617,
+        "f1": 0.5909090909090909,
+        "test_reports": 122
+      },
+      "Ground Incursion Taxiway": {
+        "threshold": 0.34116485714912415,
+        "f1": 0.6063829787234043,
+        "test_reports": 94
+      },
+      "Inflight Event / Encounter CFTT / CFIT": {
+        "threshold": 0.6351085305213928,
+        "f1": 0.8357541899441341,
+        "test_reports": 513
+      },
+      "Inflight Event / Encounter Fuel Issue": {
+        "threshold": 0.32646146416664124,
+        "f1": 0.7704280155642024,
+        "test_reports": 119
+      },
+      "Inflight Event / Encounter Loss Of Aircraft Control": {
+        "threshold": 0.42769351601600647,
+        "f1": 0.2788844621513944,
+        "test_reports": 163
+      },
+      "Inflight Event / Encounter Other / Unknown": {
+        "threshold": 0.3447124660015106,
+        "f1": 0.15384615384615385,
+        "test_reports": 59
+      },
+      "Inflight Event / Encounter Unstabilized Approach": {
+        "threshold": 0.44045591354370117,
+        "f1": 0.508833922261484,
+        "test_reports": 145
+      },
+      "Inflight Event / Encounter Wake Vortex Encounter": {
+        "threshold": 0.5826780796051025,
+        "f1": 0.923728813559322,
+        "test_reports": 116
+      },
+      "Inflight Event / Encounter Weather / Turbulence": {
+        "threshold": 0.3182080090045929,
+        "f1": 0.7218628719275549,
+        "test_reports": 400
+      }
+    }
+  },
+  {
+    "model": "microsoft/deberta-v3-base (10 epochs)",
+    "text": "narrative",
+    "seed": 2,
+    "n_train": 37596,
+    "truncated_share": 0.2343334397276306,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.2301898971073171,
+        "val_macro_f1": 0.49659043428823996,
+        "seconds": 298
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.11639229949325958,
+        "val_macro_f1": 0.5788812710244988,
+        "seconds": 303
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.10226847091570813,
+        "val_macro_f1": 0.6053805700720464,
+        "seconds": 301
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.0934588290893651,
+        "val_macro_f1": 0.6180933967333649,
+        "seconds": 302
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.08626280282960927,
+        "val_macro_f1": 0.6274200354193581,
+        "seconds": 301
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.07934167343489033,
+        "val_macro_f1": 0.6260480393240482,
+        "seconds": 302
+      },
+      {
+        "epoch": 7,
+        "train_loss": 0.07328915600446945,
+        "val_macro_f1": 0.630421349321826,
+        "seconds": 302
+      },
+      {
+        "epoch": 8,
+        "train_loss": 0.06765590364707912,
+        "val_macro_f1": 0.6290810482434538,
+        "seconds": 300
+      },
+      {
+        "epoch": 9,
+        "train_loss": 0.06273294059440811,
+        "val_macro_f1": 0.6285055375178632,
+        "seconds": 303
+      },
+      {
+        "epoch": 10,
+        "train_loss": 0.059221022116376996,
+        "val_macro_f1": 0.6280466082880625,
+        "seconds": 301
+      }
+    ],
+    "epochs": 10,
+    "lr": 2e-05,
+    "batch": 16,
+    "max_length": 512,
+    "limit": null,
+    "device": "NVIDIA GeForce RTX 5090",
+    "n_test": 5133,
+    "temperature": 1.2743993341560937,
+    "calibration_error_before": 0.023404712362027433,
+    "calibration_error_after": 0.01361120853776715,
+    "test": {
+      "macro_f1": 0.5861425643714181,
+      "micro_f1": 0.6597044469472032,
+      "macro_auc": 0.9238975944901331,
+      "macro_ap": 0.6113271700708781
+    },
+    "test_macro_f1_interval": [
+      0.5763573615706352,
+      0.5952908573715312
+    ],
+    "test_with_0.5": {
+      "macro_f1": 0.5335244894791379,
+      "micro_f1": 0.6054123607704371,
+      "macro_auc": 0.9238975944901331,
+      "macro_ap": 0.6113271700708781
+    },
+    "per_label": {
+      "ATC Issue All Types": {
+        "threshold": 0.26191723346710205,
+        "f1": 0.7226027397260274,
+        "test_reports": 858
+      },
+      "Aircraft Equipment Problem Critical": {
+        "threshold": 0.2490919530391693,
+        "f1": 0.748371335504886,
+        "test_reports": 1289
+      },
+      "Aircraft Equipment Problem Less Severe": {
+        "threshold": 0.2900730073451996,
+        "f1": 0.5451010886469674,
+        "test_reports": 923
+      },
+      "Airspace Violation All Types": {
+        "threshold": 0.3697383403778076,
+        "f1": 0.5693430656934306,
+        "test_reports": 239
+      },
+      "Conflict Airborne Conflict": {
+        "threshold": 0.5726628303527832,
+        "f1": 0.4881516587677725,
+        "test_reports": 212
+      },
+      "Conflict Ground Conflict, Critical": {
+        "threshold": 0.2913370132446289,
+        "f1": 0.8107074569789675,
+        "test_reports": 276
+      },
+      "Conflict Ground Conflict, Less Severe": {
+        "threshold": 0.352765828371048,
+        "f1": 0.1935483870967742,
+        "test_reports": 62
+      },
+      "Conflict NMAC": {
+        "threshold": 0.125957190990448,
+        "f1": 0.8945518453427065,
+        "test_reports": 561
+      },
+      "Deviation - Altitude Crossing Restriction Not Met": {
+        "threshold": 0.376189649105072,
+        "f1": 0.6266666666666667,
+        "test_reports": 89
+      },
+      "Deviation - Altitude Excursion From Assigned Altitude": {
+        "threshold": 0.37403416633605957,
+        "f1": 0.4945904173106646,
+        "test_reports": 352
+      },
+      "Deviation - Altitude Overshoot": {
+        "threshold": 0.28755468130111694,
+        "f1": 0.521978021978022,
+        "test_reports": 164
+      },
+      "Deviation - Speed All Types": {
+        "threshold": 0.42508837580680847,
+        "f1": 0.5887445887445888,
+        "test_reports": 144
+      },
+      "Deviation - Track / Heading All Types": {
+        "threshold": 0.5085720419883728,
+        "f1": 0.5945017182130584,
+        "test_reports": 362
+      },
+      "Deviation / Discrepancy - Procedural Clearance": {
+        "threshold": 0.3534660041332245,
+        "f1": 0.5683257918552036,
+        "test_reports": 1333
+      },
+      "Deviation / Discrepancy - Procedural FAR": {
+        "threshold": 0.31728166341781616,
+        "f1": 0.310841546626232,
+        "test_reports": 935
+      },
+      "Deviation / Discrepancy - Procedural Hazardous Material Violation": {
+        "threshold": 0.770971953868866,
+        "f1": 0.9285714285714286,
+        "test_reports": 252
+      },
+      "Deviation / Discrepancy - Procedural MEL / CDL": {
+        "threshold": 0.18768075108528137,
+        "f1": 0.5907172995780591,
+        "test_reports": 119
+      },
+      "Deviation / Discrepancy - Procedural Maintenance": {
+        "threshold": 0.11430186033248901,
+        "f1": 0.6596701649175413,
+        "test_reports": 353
+      },
+      "Deviation / Discrepancy - Procedural Other / Unknown": {
+        "threshold": 0.09378892928361893,
+        "f1": 0.05755395683453238,
+        "test_reports": 18
+      },
+      "Deviation / Discrepancy - Procedural Published Material / Policy": {
+        "threshold": 0.2279474437236786,
+        "f1": 0.7409380085811511,
+        "test_reports": 3260
+      },
+      "Deviation / Discrepancy - Procedural Weight And Balance": {
+        "threshold": 0.26788583397865295,
+        "f1": 0.44642857142857145,
+        "test_reports": 138
+      },
+      "Flight Deck / Cabin / Aircraft Event Illness / Injury": {
+        "threshold": 0.3361569344997406,
+        "f1": 0.6590038314176245,
+        "test_reports": 122
+      },
+      "Flight Deck / Cabin / Aircraft Event Other / Unknown": {
+        "threshold": 0.26668524742126465,
+        "f1": 0.16574585635359115,
+        "test_reports": 86
+      },
+      "Flight Deck / Cabin / Aircraft Event Smoke / Fire / Fumes / Odor": {
+        "threshold": 0.7404460310935974,
+        "f1": 0.9116809116809117,
+        "test_reports": 354
+      },
+      "Ground Event / Encounter Ground Strike - Aircraft": {
+        "threshold": 0.3675980865955353,
+        "f1": 0.6197183098591549,
+        "test_reports": 99
+      },
+      "Ground Event / Encounter Loss Of Aircraft Control": {
+        "threshold": 0.18768075108528137,
+        "f1": 0.7615384615384615,
+        "test_reports": 285
+      },
+      "Ground Event / Encounter Object": {
+        "threshold": 0.3273236155509949,
+        "f1": 0.5964912280701754,
+        "test_reports": 55
+      },
+      "Ground Event / Encounter Other / Unknown": {
+        "threshold": 0.415752649307251,
+        "f1": 0.19548872180451127,
+        "test_reports": 138
+      },
+      "Ground Excursion Runway": {
+        "threshold": 0.3958006501197815,
+        "f1": 0.8266666666666667,
+        "test_reports": 145
+      },
+      "Ground Incursion Runway": {
+        "threshold": 0.46004658937454224,
+        "f1": 0.5800865800865801,
+        "test_reports": 122
+      },
+      "Ground Incursion Taxiway": {
+        "threshold": 0.26548805832862854,
+        "f1": 0.6105263157894737,
+        "test_reports": 94
+      },
+      "Inflight Event / Encounter CFTT / CFIT": {
+        "threshold": 0.5530568361282349,
+        "f1": 0.8698412698412699,
+        "test_reports": 513
+      },
+      "Inflight Event / Encounter Fuel Issue": {
+        "threshold": 0.3015649914741516,
+        "f1": 0.76,
+        "test_reports": 119
+      },
+      "Inflight Event / Encounter Loss Of Aircraft Control": {
+        "threshold": 0.36191633343696594,
+        "f1": 0.36363636363636365,
+        "test_reports": 163
+      },
+      "Inflight Event / Encounter Other / Unknown": {
+        "threshold": 0.2225981503725052,
+        "f1": 0.13740458015267176,
+        "test_reports": 59
+      },
+      "Inflight Event / Encounter Unstabilized Approach": {
+        "threshold": 0.4053683280944824,
+        "f1": 0.47297297297297297,
+        "test_reports": 145
+      },
+      "Inflight Event / Encounter Wake Vortex Encounter": {
+        "threshold": 0.40573781728744507,
+        "f1": 0.9243697478991597,
+        "test_reports": 116
+      },
+      "Inflight Event / Encounter Weather / Turbulence": {
+        "threshold": 0.3819613754749298,
+        "f1": 0.7163398692810458,
+        "test_reports": 400
+      }
+    }
+  },
+  {
+    "model": "microsoft/deberta-v3-base",
+    "text": "narrative",
+    "seed": 0,
+    "n_train": 37596,
+    "truncated_share": 0.2343334397276306,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.18847018154060588,
+        "val_macro_f1": 0.5239935318765333,
+        "seconds": 471
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.11173197296230084,
+        "val_macro_f1": 0.5882007555166877,
+        "seconds": 883
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.09961263806420438,
+        "val_macro_f1": 0.6004738957969851,
+        "seconds": 731
+      }
+    ],
+    "epochs": 3,
+    "lr": 2e-05,
+    "batch": 16,
+    "max_length": 512,
+    "limit": null,
+    "device": "NVIDIA GeForce RTX 5090",
+    "n_test": 5133,
+    "temperature": 1.0116057370678078,
+    "calibration_error_before": 0.016840498986318102,
+    "calibration_error_after": 0.016425801430215776,
+    "test": {
+      "macro_f1": 0.5527300865690966,
+      "micro_f1": 0.6501850872554205,
+      "macro_auc": 0.9200290951457354,
+      "macro_ap": 0.5776340864542435
+    },
+    "test_macro_f1_interval": [
+      0.5428168180938828,
+      0.5608159093709154
+    ],
+    "test_with_0.5": {
+      "macro_f1": 0.43656144718357154,
+      "micro_f1": 0.5704180338347467,
+      "macro_auc": 0.9200290951457354,
+      "macro_ap": 0.5776340864542435
+    },
+    "per_label": {
+      "ATC Issue All Types": {
+        "threshold": 0.40511125326156616,
+        "f1": 0.7092882991556092,
+        "test_reports": 858
+      },
+      "Aircraft Equipment Problem Critical": {
+        "threshold": 0.23615501821041107,
+        "f1": 0.7920500552079499,
+        "test_reports": 1289
+      },
+      "Aircraft Equipment Problem Less Severe": {
+        "threshold": 0.30769842863082886,
+        "f1": 0.5346456692913386,
+        "test_reports": 923
+      },
+      "Airspace Violation All Types": {
+        "threshold": 0.32523614168167114,
+        "f1": 0.5728643216080402,
+        "test_reports": 239
+      },
+      "Conflict Airborne Conflict": {
+        "threshold": 0.30769842863082886,
+        "f1": 0.43736730360934184,
+        "test_reports": 212
+      },
+      "Conflict Ground Conflict, Critical": {
+        "threshold": 0.26816096901893616,
+        "f1": 0.79182156133829,
+        "test_reports": 276
+      },
+      "Conflict Ground Conflict, Less Severe": {
+        "threshold": 0.22789888083934784,
+        "f1": 0.1532567049808429,
+        "test_reports": 62
+      },
+      "Conflict NMAC": {
+        "threshold": 0.3617836534976959,
+        "f1": 0.8692515779981965,
+        "test_reports": 561
+      },
+      "Deviation - Altitude Crossing Restriction Not Met": {
+        "threshold": 0.4135134220123291,
+        "f1": 0.46153846153846156,
+        "test_reports": 89
+      },
+      "Deviation - Altitude Excursion From Assigned Altitude": {
+        "threshold": 0.1758713275194168,
+        "f1": 0.4821002386634845,
+        "test_reports": 352
+      },
+      "Deviation - Altitude Overshoot": {
+        "threshold": 0.27120304107666016,
+        "f1": 0.46308724832214765,
+        "test_reports": 164
+      },
+      "Deviation - Speed All Types": {
+        "threshold": 0.40511125326156616,
+        "f1": 0.5132743362831859,
+        "test_reports": 144
+      },
+      "Deviation - Track / Heading All Types": {
+        "threshold": 0.25036856532096863,
+        "f1": 0.5900621118012422,
+        "test_reports": 362
+      },
+      "Deviation / Discrepancy - Procedural Clearance": {
+        "threshold": 0.29710957407951355,
+        "f1": 0.5838779956427015,
+        "test_reports": 1333
+      },
+      "Deviation / Discrepancy - Procedural FAR": {
+        "threshold": 0.16925571858882904,
+        "f1": 0.40694444444444444,
+        "test_reports": 935
+      },
+      "Deviation / Discrepancy - Procedural Hazardous Material Violation": {
+        "threshold": 0.46770545840263367,
+        "f1": 0.9217758985200846,
+        "test_reports": 252
+      },
+      "Deviation / Discrepancy - Procedural MEL / CDL": {
+        "threshold": 0.09896829724311829,
+        "f1": 0.5470085470085471,
+        "test_reports": 119
+      },
+      "Deviation / Discrepancy - Procedural Maintenance": {
+        "threshold": 0.11676871031522751,
+        "f1": 0.694136291600634,
+        "test_reports": 353
+      },
+      "Deviation / Discrepancy - Procedural Other / Unknown": {
+        "threshold": 0.03093630075454712,
+        "f1": 0.02962962962962963,
+        "test_reports": 18
+      },
+      "Deviation / Discrepancy - Procedural Published Material / Policy": {
+        "threshold": 0.22384783625602722,
+        "f1": 0.7448049035730303,
+        "test_reports": 3260
+      },
+      "Deviation / Discrepancy - Procedural Weight And Balance": {
+        "threshold": 0.4233796298503876,
+        "f1": 0.38190954773869346,
+        "test_reports": 138
+      },
+      "Flight Deck / Cabin / Aircraft Event Illness / Injury": {
+        "threshold": 0.3243893086910248,
+        "f1": 0.6111111111111112,
+        "test_reports": 122
+      },
+      "Flight Deck / Cabin / Aircraft Event Other / Unknown": {
+        "threshold": 0.15059742331504822,
+        "f1": 0.1708542713567839,
+        "test_reports": 86
+      },
+      "Flight Deck / Cabin / Aircraft Event Smoke / Fire / Fumes / Odor": {
+        "threshold": 0.5588541626930237,
+        "f1": 0.9205020920502092,
+        "test_reports": 354
+      },
+      "Ground Event / Encounter Ground Strike - Aircraft": {
+        "threshold": 0.16925571858882904,
+        "f1": 0.44886363636363635,
+        "test_reports": 99
+      },
+      "Ground Event / Encounter Loss Of Aircraft Control": {
+        "threshold": 0.22926065325737,
+        "f1": 0.7769516728624535,
+        "test_reports": 285
+      },
+      "Ground Event / Encounter Object": {
+        "threshold": 0.12497232109308243,
+        "f1": 0.2827586206896552,
+        "test_reports": 55
+      },
+      "Ground Event / Encounter Other / Unknown": {
+        "threshold": 0.2043662816286087,
+        "f1": 0.23563218390804597,
+        "test_reports": 138
+      },
+      "Ground Excursion Runway": {
+        "threshold": 0.47696831822395325,
+        "f1": 0.7267080745341615,
+        "test_reports": 145
+      },
+      "Ground Incursion Runway": {
+        "threshold": 0.40139439702033997,
+        "f1": 0.4344262295081967,
+        "test_reports": 122
+      },
+      "Ground Incursion Taxiway": {
+        "threshold": 0.3529161512851715,
+        "f1": 0.5454545454545454,
+        "test_reports": 94
+      },
+      "Inflight Event / Encounter CFTT / CFIT": {
+        "threshold": 0.3963022828102112,
+        "f1": 0.870116156282999,
+        "test_reports": 513
+      },
+      "Inflight Event / Encounter Fuel Issue": {
+        "threshold": 0.6147288084030151,
+        "f1": 0.7557603686635944,
+        "test_reports": 119
+      },
+      "Inflight Event / Encounter Loss Of Aircraft Control": {
+        "threshold": 0.3210133910179138,
+        "f1": 0.2913907284768212,
+        "test_reports": 163
+      },
+      "Inflight Event / Encounter Other / Unknown": {
+        "threshold": 0.1318865418434143,
+        "f1": 0.11510791366906475,
+        "test_reports": 59
+      },
+      "Inflight Event / Encounter Unstabilized Approach": {
+        "threshold": 0.32693326473236084,
+        "f1": 0.4980544747081712,
+        "test_reports": 145
+      },
+      "Inflight Event / Encounter Wake Vortex Encounter": {
+        "threshold": 0.5850812196731567,
+        "f1": 0.9184549356223176,
+        "test_reports": 116
+      },
+      "Inflight Event / Encounter Weather / Turbulence": {
+        "threshold": 0.26816096901893616,
+        "f1": 0.72090112640801,
+        "test_reports": 400
+      }
+    }
+  },
+  {
+    "model": "microsoft/deberta-v3-base",
+    "text": "narrative",
+    "seed": 1,
+    "n_train": 37596,
+    "truncated_share": 0.2343334397276306,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.18815935594921415,
+        "val_macro_f1": 0.5099648333631696,
+        "seconds": 488
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.11368505113302393,
+        "val_macro_f1": 0.5763602814307711,
+        "seconds": 428
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.10134243952308564,
+        "val_macro_f1": 0.5961055497988342,
+        "seconds": 471
+      }
+    ],
+    "epochs": 3,
+    "lr": 2e-05,
+    "batch": 16,
+    "max_length": 512,
+    "limit": null,
+    "device": "NVIDIA GeForce RTX 5090",
+    "n_test": 5133,
+    "temperature": 1.0119133779081362,
+    "calibration_error_before": 0.017115599562857933,
+    "calibration_error_after": 0.01668104115483607,
+    "test": {
+      "macro_f1": 0.5519337327568458,
+      "micro_f1": 0.6459376139490172,
+      "macro_auc": 0.9152593893264307,
+      "macro_ap": 0.5692123504264244
+    },
+    "test_macro_f1_interval": [
+      0.541943650883338,
+      0.560786915773768
+    ],
+    "test_with_0.5": {
+      "macro_f1": 0.4331931421211841,
+      "micro_f1": 0.5601649059520742,
+      "macro_auc": 0.9152593893264307,
+      "macro_ap": 0.5692123504264244
+    },
+    "per_label": {
+      "ATC Issue All Types": {
+        "threshold": 0.36450186371803284,
+        "f1": 0.7342211928199189,
+        "test_reports": 858
+      },
+      "Aircraft Equipment Problem Critical": {
+        "threshold": 0.2939493954181671,
+        "f1": 0.7722923842326828,
+        "test_reports": 1289
+      },
+      "Aircraft Equipment Problem Less Severe": {
+        "threshold": 0.30857399106025696,
+        "f1": 0.5388845247446976,
+        "test_reports": 923
+      },
+      "Airspace Violation All Types": {
+        "threshold": 0.18160636723041534,
+        "f1": 0.5346062052505967,
+        "test_reports": 239
+      },
+      "Conflict Airborne Conflict": {
+        "threshold": 0.36718863248825073,
+        "f1": 0.45901639344262296,
+        "test_reports": 212
+      },
+      "Conflict Ground Conflict, Critical": {
+        "threshold": 0.2489846646785736,
+        "f1": 0.802158273381295,
+        "test_reports": 276
+      },
+      "Conflict Ground Conflict, Less Severe": {
+        "threshold": 0.2432548999786377,
+        "f1": 0.14457831325301204,
+        "test_reports": 62
+      },
+      "Conflict NMAC": {
+        "threshold": 0.3152015209197998,
+        "f1": 0.8743362831858407,
+        "test_reports": 561
+      },
+      "Deviation - Altitude Crossing Restriction Not Met": {
+        "threshold": 0.15066473186016083,
+        "f1": 0.5729166666666666,
+        "test_reports": 89
+      },
+      "Deviation - Altitude Excursion From Assigned Altitude": {
+        "threshold": 0.18977724015712738,
+        "f1": 0.4713541666666667,
+        "test_reports": 352
+      },
+      "Deviation - Altitude Overshoot": {
+        "threshold": 0.2577470541000366,
+        "f1": 0.4861111111111111,
+        "test_reports": 164
+      },
+      "Deviation - Speed All Types": {
+        "threshold": 0.37620341777801514,
+        "f1": 0.5152838427947598,
+        "test_reports": 144
+      },
+      "Deviation - Track / Heading All Types": {
+        "threshold": 0.26520103216171265,
+        "f1": 0.5700787401574803,
+        "test_reports": 362
+      },
+      "Deviation / Discrepancy - Procedural Clearance": {
+        "threshold": 0.3028387427330017,
+        "f1": 0.5634563456345635,
+        "test_reports": 1333
+      },
+      "Deviation / Discrepancy - Procedural FAR": {
+        "threshold": 0.16185759007930756,
+        "f1": 0.3628571428571429,
+        "test_reports": 935
+      },
+      "Deviation / Discrepancy - Procedural Hazardous Material Violation": {
+        "threshold": 0.30692917108535767,
+        "f1": 0.9330543933054394,
+        "test_reports": 252
+      },
+      "Deviation / Discrepancy - Procedural MEL / CDL": {
+        "threshold": 0.17932270467281342,
+        "f1": 0.5871559633027523,
+        "test_reports": 119
+      },
+      "Deviation / Discrepancy - Procedural Maintenance": {
+        "threshold": 0.08730144053697586,
+        "f1": 0.6850152905198776,
+        "test_reports": 353
+      },
+      "Deviation / Discrepancy - Procedural Other / Unknown": {
+        "threshold": 0.034897319972515106,
+        "f1": 0.04419889502762431,
+        "test_reports": 18
+      },
+      "Deviation / Discrepancy - Procedural Published Material / Policy": {
+        "threshold": 0.2146623134613037,
+        "f1": 0.7428148148148148,
+        "test_reports": 3260
+      },
+      "Deviation / Discrepancy - Procedural Weight And Balance": {
+        "threshold": 0.3415837287902832,
+        "f1": 0.3880597014925373,
+        "test_reports": 138
+      },
+      "Flight Deck / Cabin / Aircraft Event Illness / Injury": {
+        "threshold": 0.5318041443824768,
+        "f1": 0.5904761904761905,
+        "test_reports": 122
+      },
+      "Flight Deck / Cabin / Aircraft Event Other / Unknown": {
+        "threshold": 0.19700251519680023,
+        "f1": 0.147239263803681,
+        "test_reports": 86
+      },
+      "Flight Deck / Cabin / Aircraft Event Smoke / Fire / Fumes / Odor": {
+        "threshold": 0.2461085468530655,
+        "f1": 0.9140518417462483,
+        "test_reports": 354
+      },
+      "Ground Event / Encounter Ground Strike - Aircraft": {
+        "threshold": 0.3235926926136017,
+        "f1": 0.49038461538461536,
+        "test_reports": 99
+      },
+      "Ground Event / Encounter Loss Of Aircraft Control": {
+        "threshold": 0.18507419526576996,
+        "f1": 0.7669724770642202,
+        "test_reports": 285
+      },
+      "Ground Event / Encounter Object": {
+        "threshold": 0.0779474750161171,
+        "f1": 0.26273458445040215,
+        "test_reports": 55
+      },
+      "Ground Event / Encounter Other / Unknown": {
+        "threshold": 0.31187811493873596,
+        "f1": 0.16216216216216217,
+        "test_reports": 138
+      },
+      "Ground Excursion Runway": {
+        "threshold": 0.3921843469142914,
+        "f1": 0.7262247838616714,
+        "test_reports": 145
+      },
+      "Ground Incursion Runway": {
+        "threshold": 0.42528849840164185,
+        "f1": 0.452991452991453,
+        "test_reports": 122
+      },
+      "Ground Incursion Taxiway": {
+        "threshold": 0.3816542625427246,
+        "f1": 0.5263157894736842,
+        "test_reports": 94
+      },
+      "Inflight Event / Encounter CFTT / CFIT": {
+        "threshold": 0.3582656979560852,
+        "f1": 0.8623265741728922,
+        "test_reports": 513
+      },
+      "Inflight Event / Encounter Fuel Issue": {
+        "threshold": 0.282859206199646,
+        "f1": 0.7567567567567568,
+        "test_reports": 119
+      },
+      "Inflight Event / Encounter Loss Of Aircraft Control": {
+        "threshold": 0.2955542802810669,
+        "f1": 0.3042071197411003,
+        "test_reports": 163
+      },
+      "Inflight Event / Encounter Other / Unknown": {
+        "threshold": 0.08134256303310394,
+        "f1": 0.07659574468085106,
+        "test_reports": 59
+      },
+      "Inflight Event / Encounter Unstabilized Approach": {
+        "threshold": 0.2562727630138397,
+        "f1": 0.50187265917603,
+        "test_reports": 145
+      },
+      "Inflight Event / Encounter Wake Vortex Encounter": {
+        "threshold": 0.5198939442634583,
+        "f1": 0.9411764705882353,
+        "test_reports": 116
+      },
+      "Inflight Event / Encounter Weather / Turbulence": {
+        "threshold": 0.2577470541000366,
+        "f1": 0.7085427135678392,
+        "test_reports": 400
+      }
+    }
+  },
+  {
+    "model": "microsoft/deberta-v3-base",
+    "text": "narrative",
+    "seed": 2,
+    "n_train": 37596,
+    "truncated_share": 0.2343334397276306,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.18892997000128664,
+        "val_macro_f1": 0.5279608675059837,
+        "seconds": 423
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.11133265984502244,
+        "val_macro_f1": 0.5840531542626907,
+        "seconds": 1951
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.09907146443077859,
+        "val_macro_f1": 0.6007967456736714,
+        "seconds": 1203
+      }
+    ],
+    "epochs": 3,
+    "lr": 2e-05,
+    "batch": 16,
+    "max_length": 512,
+    "limit": null,
+    "device": "NVIDIA GeForce RTX 5090",
+    "n_test": 5133,
+    "temperature": 1.007331347142296,
+    "calibration_error_before": 0.015970019774760945,
+    "calibration_error_after": 0.01569391390705534,
+    "test": {
+      "macro_f1": 0.5551277682323846,
+      "micro_f1": 0.651195593766792,
+      "macro_auc": 0.9199556133026648,
+      "macro_ap": 0.5786668629259972
+    },
+    "test_macro_f1_interval": [
+      0.5451995803459937,
+      0.5636631227368984
+    ],
+    "test_with_0.5": {
+      "macro_f1": 0.45788315410963787,
+      "micro_f1": 0.5778748792067561,
+      "macro_auc": 0.9199556133026648,
+      "macro_ap": 0.5786668629259972
+    },
+    "per_label": {
+      "ATC Issue All Types": {
+        "threshold": 0.37293925881385803,
+        "f1": 0.7165071770334929,
+        "test_reports": 858
+      },
+      "Aircraft Equipment Problem Critical": {
+        "threshold": 0.29553908109664917,
+        "f1": 0.7813229571984436,
+        "test_reports": 1289
+      },
+      "Aircraft Equipment Problem Less Severe": {
+        "threshold": 0.3245569169521332,
+        "f1": 0.5372035977105478,
+        "test_reports": 923
+      },
+      "Airspace Violation All Types": {
+        "threshold": 0.25387826561927795,
+        "f1": 0.5714285714285714,
+        "test_reports": 239
+      },
+      "Conflict Airborne Conflict": {
+        "threshold": 0.4188062250614166,
+        "f1": 0.4292929292929293,
+        "test_reports": 212
+      },
+      "Conflict Ground Conflict, Critical": {
+        "threshold": 0.35498812794685364,
+        "f1": 0.7647058823529411,
+        "test_reports": 276
+      },
+      "Conflict Ground Conflict, Less Severe": {
+        "threshold": 0.2394694685935974,
+        "f1": 0.19305019305019305,
+        "test_reports": 62
+      },
+      "Conflict NMAC": {
+        "threshold": 0.4268500804901123,
+        "f1": 0.8644222020018199,
+        "test_reports": 561
+      },
+      "Deviation - Altitude Crossing Restriction Not Met": {
+        "threshold": 0.3541007339954376,
+        "f1": 0.5068493150684932,
+        "test_reports": 89
+      },
+      "Deviation - Altitude Excursion From Assigned Altitude": {
+        "threshold": 0.26580941677093506,
+        "f1": 0.45738636363636365,
+        "test_reports": 352
+      },
+      "Deviation - Altitude Overshoot": {
+        "threshold": 0.25979939103126526,
+        "f1": 0.4768211920529801,
+        "test_reports": 164
+      },
+      "Deviation - Speed All Types": {
+        "threshold": 0.48255690932273865,
+        "f1": 0.44776119402985076,
+        "test_reports": 144
+      },
+      "Deviation - Track / Heading All Types": {
+        "threshold": 0.34091272950172424,
+        "f1": 0.5709459459459459,
+        "test_reports": 362
+      },
+      "Deviation / Discrepancy - Procedural Clearance": {
+        "threshold": 0.2719074785709381,
+        "f1": 0.5960378983634798,
+        "test_reports": 1333
+      },
+      "Deviation / Discrepancy - Procedural FAR": {
+        "threshold": 0.17269599437713623,
+        "f1": 0.34859675036927623,
+        "test_reports": 935
+      },
+      "Deviation / Discrepancy - Procedural Hazardous Material Violation": {
+        "threshold": 0.4906701147556305,
+        "f1": 0.9330543933054394,
+        "test_reports": 252
+      },
+      "Deviation / Discrepancy - Procedural MEL / CDL": {
+        "threshold": 0.12662285566329956,
+        "f1": 0.6147186147186147,
+        "test_reports": 119
+      },
+      "Deviation / Discrepancy - Procedural Maintenance": {
+        "threshold": 0.11274532973766327,
+        "f1": 0.6751188589540412,
+        "test_reports": 353
+      },
+      "Deviation / Discrepancy - Procedural Other / Unknown": {
+        "threshold": 0.05860629677772522,
+        "f1": 0.03508771929824561,
+        "test_reports": 18
+      },
+      "Deviation / Discrepancy - Procedural Published Material / Policy": {
+        "threshold": 0.2162870317697525,
+        "f1": 0.7471196454948301,
+        "test_reports": 3260
+      },
+      "Deviation / Discrepancy - Procedural Weight And Balance": {
+        "threshold": 0.26129359006881714,
+        "f1": 0.4406779661016949,
+        "test_reports": 138
+      },
+      "Flight Deck / Cabin / Aircraft Event Illness / Injury": {
+        "threshold": 0.3111061155796051,
+        "f1": 0.6588235294117647,
+        "test_reports": 122
+      },
+      "Flight Deck / Cabin / Aircraft Event Other / Unknown": {
+        "threshold": 0.13274939358234406,
+        "f1": 0.18410041841004185,
+        "test_reports": 86
+      },
+      "Flight Deck / Cabin / Aircraft Event Smoke / Fire / Fumes / Odor": {
+        "threshold": 0.42448005080223083,
+        "f1": 0.9220246238030095,
+        "test_reports": 354
+      },
+      "Ground Event / Encounter Ground Strike - Aircraft": {
+        "threshold": 0.23109754920005798,
+        "f1": 0.48184818481848185,
+        "test_reports": 99
+      },
+      "Ground Event / Encounter Loss Of Aircraft Control": {
+        "threshold": 0.16507679224014282,
+        "f1": 0.7661870503597122,
+        "test_reports": 285
+      },
+      "Ground Event / Encounter Object": {
+        "threshold": 0.07604653388261795,
+        "f1": 0.2534435261707989,
+        "test_reports": 55
+      },
+      "Ground Event / Encounter Other / Unknown": {
+        "threshold": 0.28912153840065,
+        "f1": 0.19285714285714287,
+        "test_reports": 138
+      },
+      "Ground Excursion Runway": {
+        "threshold": 0.5002745985984802,
+        "f1": 0.76,
+        "test_reports": 145
+      },
+      "Ground Incursion Runway": {
+        "threshold": 0.42874857783317566,
+        "f1": 0.41767068273092367,
+        "test_reports": 122
+      },
+      "Ground Incursion Taxiway": {
+        "threshold": 0.40145277976989746,
+        "f1": 0.5276073619631901,
+        "test_reports": 94
+      },
+      "Inflight Event / Encounter CFTT / CFIT": {
+        "threshold": 0.3004060983657837,
+        "f1": 0.8782518210197711,
+        "test_reports": 513
+      },
+      "Inflight Event / Encounter Fuel Issue": {
+        "threshold": 0.3365696966648102,
+        "f1": 0.7611336032388664,
+        "test_reports": 119
+      },
+      "Inflight Event / Encounter Loss Of Aircraft Control": {
+        "threshold": 0.30944639444351196,
+        "f1": 0.3706293706293706,
+        "test_reports": 163
+      },
+      "Inflight Event / Encounter Other / Unknown": {
+        "threshold": 0.07389524579048157,
+        "f1": 0.0972972972972973,
+        "test_reports": 59
+      },
+      "Inflight Event / Encounter Unstabilized Approach": {
+        "threshold": 0.31444019079208374,
+        "f1": 0.4697508896797153,
+        "test_reports": 145
+      },
+      "Inflight Event / Encounter Wake Vortex Encounter": {
+        "threshold": 0.3541007339954376,
+        "f1": 0.926829268292683,
+        "test_reports": 116
+      },
+      "Inflight Event / Encounter Weather / Turbulence": {
+        "threshold": 0.41833436489105225,
+        "f1": 0.7182910547396528,
+        "test_reports": 400
+      }
+    }
+  },
+  {
+    "model": "microsoft/deberta-v3-base",
+    "text": "synopsis+narrative",
+    "seed": 0,
+    "n_train": 37596,
+    "truncated_share": 0.2692041706564528,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.18614077393044817,
+        "val_macro_f1": 0.5518476656959699,
+        "seconds": 525
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.1067509095339065,
+        "val_macro_f1": 0.6162207245634646,
+        "seconds": 579
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.09396500119344985,
+        "val_macro_f1": 0.6326011959746287,
+        "seconds": 773
+      }
+    ],
+    "epochs": 3,
+    "lr": 2e-05,
+    "batch": 16,
+    "max_length": 512,
+    "limit": null,
+    "device": "NVIDIA GeForce RTX 5090",
+    "n_test": 5133,
+    "temperature": 1.0140136045798374,
+    "calibration_error_before": 0.015805094523483384,
+    "calibration_error_after": 0.015331642405150149,
+    "test": {
+      "macro_f1": 0.592672678560871,
+      "micro_f1": 0.6657491020175232,
+      "macro_auc": 0.9252741210743777,
+      "macro_ap": 0.615794603550135
+    },
+    "test_macro_f1_interval": [
+      0.5833448680152189,
+      0.6007024514907459
+    ],
+    "test_with_0.5": {
+      "macro_f1": 0.48093576665207227,
+      "micro_f1": 0.5986861132917407,
+      "macro_auc": 0.9252741210743777,
+      "macro_ap": 0.615794603550135
+    },
+    "per_label": {
+      "ATC Issue All Types": {
+        "threshold": 0.3988482654094696,
+        "f1": 0.7419918462434478,
+        "test_reports": 858
+      },
+      "Aircraft Equipment Problem Critical": {
+        "threshold": 0.16548755764961243,
+        "f1": 0.7992263056092843,
+        "test_reports": 1289
+      },
+      "Aircraft Equipment Problem Less Severe": {
+        "threshold": 0.36387643218040466,
+        "f1": 0.5269658295594895,
+        "test_reports": 923
+      },
+      "Airspace Violation All Types": {
+        "threshold": 0.2641123831272125,
+        "f1": 0.6208530805687204,
+        "test_reports": 239
+      },
+      "Conflict Airborne Conflict": {
+        "threshold": 0.39838650822639465,
+        "f1": 0.6104783599088838,
+        "test_reports": 212
+      },
+      "Conflict Ground Conflict, Critical": {
+        "threshold": 0.22436122596263885,
+        "f1": 0.8555758683729433,
+        "test_reports": 276
+      },
+      "Conflict Ground Conflict, Less Severe": {
+        "threshold": 0.17417600750923157,
+        "f1": 0.17747440273037543,
+        "test_reports": 62
+      },
+      "Conflict NMAC": {
+        "threshold": 0.3988482654094696,
+        "f1": 0.9301470588235294,
+        "test_reports": 561
+      },
+      "Deviation - Altitude Crossing Restriction Not Met": {
+        "threshold": 0.3901069164276123,
+        "f1": 0.5147058823529411,
+        "test_reports": 89
+      },
+      "Deviation - Altitude Excursion From Assigned Altitude": {
+        "threshold": 0.3023902177810669,
+        "f1": 0.46296296296296297,
+        "test_reports": 352
+      },
+      "Deviation - Altitude Overshoot": {
+        "threshold": 0.19023993611335754,
+        "f1": 0.5830903790087464,
+        "test_reports": 164
+      },
+      "Deviation - Speed All Types": {
+        "threshold": 0.3818901479244232,
+        "f1": 0.5403225806451613,
+        "test_reports": 144
+      },
+      "Deviation - Track / Heading All Types": {
+        "threshold": 0.39469921588897705,
+        "f1": 0.6024096385542169,
+        "test_reports": 362
+      },
+      "Deviation / Discrepancy - Procedural Clearance": {
+        "threshold": 0.3859904408454895,
+        "f1": 0.5614035087719298,
+        "test_reports": 1333
+      },
+      "Deviation / Discrepancy - Procedural FAR": {
+        "threshold": 0.2138175517320633,
+        "f1": 0.3744493392070485,
+        "test_reports": 935
+      },
+      "Deviation / Discrepancy - Procedural Hazardous Material Violation": {
+        "threshold": 0.6167449355125427,
+        "f1": 0.94824016563147,
+        "test_reports": 252
+      },
+      "Deviation / Discrepancy - Procedural MEL / CDL": {
+        "threshold": 0.15920186042785645,
+        "f1": 0.5990783410138248,
+        "test_reports": 119
+      },
+      "Deviation / Discrepancy - Procedural Maintenance": {
+        "threshold": 0.12976713478565216,
+        "f1": 0.6870967741935484,
+        "test_reports": 353
+      },
+      "Deviation / Discrepancy - Procedural Other / Unknown": {
+        "threshold": 0.025667209178209305,
+        "f1": 0.02181818181818182,
+        "test_reports": 18
+      },
+      "Deviation / Discrepancy - Procedural Published Material / Policy": {
+        "threshold": 0.2581663727760315,
+        "f1": 0.7488680953818292,
+        "test_reports": 3260
+      },
+      "Deviation / Discrepancy - Procedural Weight And Balance": {
+        "threshold": 0.1926250010728836,
+        "f1": 0.5017667844522968,
+        "test_reports": 138
+      },
+      "Flight Deck / Cabin / Aircraft Event Illness / Injury": {
+        "threshold": 0.24797296524047852,
+        "f1": 0.628158844765343,
+        "test_reports": 122
+      },
+      "Flight Deck / Cabin / Aircraft Event Other / Unknown": {
+        "threshold": 0.17528699338436127,
+        "f1": 0.1919191919191919,
+        "test_reports": 86
+      },
+      "Flight Deck / Cabin / Aircraft Event Smoke / Fire / Fumes / Odor": {
+        "threshold": 0.6387943625450134,
+        "f1": 0.9179415855354659,
+        "test_reports": 354
+      },
+      "Ground Event / Encounter Ground Strike - Aircraft": {
+        "threshold": 0.28325024247169495,
+        "f1": 0.6310679611650486,
+        "test_reports": 99
+      },
+      "Ground Event / Encounter Loss Of Aircraft Control": {
+        "threshold": 0.10082539170980453,
+        "f1": 0.7841105354058722,
+        "test_reports": 285
+      },
+      "Ground Event / Encounter Object": {
+        "threshold": 0.1633705198764801,
+        "f1": 0.30493273542600896,
+        "test_reports": 55
+      },
+      "Ground Event / Encounter Other / Unknown": {
+        "threshold": 0.22436122596263885,
+        "f1": 0.2573099415204678,
+        "test_reports": 138
+      },
+      "Ground Excursion Runway": {
+        "threshold": 0.6615690588951111,
+        "f1": 0.8086642599277978,
+        "test_reports": 145
+      },
+      "Ground Incursion Runway": {
+        "threshold": 0.42261847853660583,
+        "f1": 0.5811965811965812,
+        "test_reports": 122
+      },
+      "Ground Incursion Taxiway": {
+        "threshold": 0.36298519372940063,
+        "f1": 0.64,
+        "test_reports": 94
+      },
+      "Inflight Event / Encounter CFTT / CFIT": {
+        "threshold": 0.4771431088447571,
+        "f1": 0.8961175236096537,
+        "test_reports": 513
+      },
+      "Inflight Event / Encounter Fuel Issue": {
+        "threshold": 0.33413195610046387,
+        "f1": 0.8099173553719008,
+        "test_reports": 119
+      },
+      "Inflight Event / Encounter Loss Of Aircraft Control": {
+        "threshold": 0.2671181261539459,
+        "f1": 0.4,
+        "test_reports": 163
+      },
+      "Inflight Event / Encounter Other / Unknown": {
+        "threshold": 0.13417980074882507,
+        "f1": 0.1092896174863388,
+        "test_reports": 59
+      },
+      "Inflight Event / Encounter Unstabilized Approach": {
+        "threshold": 0.2716672420501709,
+        "f1": 0.48148148148148145,
+        "test_reports": 145
+      },
+      "Inflight Event / Encounter Wake Vortex Encounter": {
+        "threshold": 0.18553771078586578,
+        "f1": 0.9421487603305785,
+        "test_reports": 116
+      },
+      "Inflight Event / Encounter Weather / Turbulence": {
+        "threshold": 0.28325024247169495,
+        "f1": 0.728380024360536,
+        "test_reports": 400
+      }
+    }
+  },
+  {
+    "model": "tfidf",
+    "text": "narrative",
+    "seed": 0,
+    "n_train": 37596,
+    "limit": null,
+    "n_test": 5133,
+    "temperature": 1.205761474643593,
+    "calibration_error_before": 0.026144045360842826,
+    "calibration_error_after": 0.017893349987758187,
+    "test": {
+      "macro_f1": 0.5685674467252919,
+      "micro_f1": 0.642399572934739,
+      "macro_auc": 0.9219661393780039,
+      "macro_ap": 0.5890189422620717
+    },
+    "test_macro_f1_interval": [
+      0.558260581921234,
+      0.5774513936033807
+    ],
+    "test_with_0.5": {
+      "macro_f1": 0.4374829721461524,
+      "micro_f1": 0.5505781584582441,
+      "macro_auc": 0.9219661393780039,
+      "macro_ap": 0.5890189422620717
+    },
+    "per_label": {
+      "ATC Issue All Types": {
+        "threshold": 0.29515097326253925,
+        "f1": 0.7277716794731065,
+        "test_reports": 858
+      },
+      "Aircraft Equipment Problem Critical": {
+        "threshold": 0.24379206914568496,
+        "f1": 0.7385512073272273,
+        "test_reports": 1289
+      },
+      "Aircraft Equipment Problem Less Severe": {
+        "threshold": 0.2755214785380941,
+        "f1": 0.4625105307497894,
+        "test_reports": 923
+      },
+      "Airspace Violation All Types": {
+        "threshold": 0.2684172649566556,
+        "f1": 0.5265700483091788,
+        "test_reports": 239
+      },
+      "Conflict Airborne Conflict": {
+        "threshold": 0.2382002244601437,
+        "f1": 0.43434343434343436,
+        "test_reports": 212
+      },
+      "Conflict Ground Conflict, Critical": {
+        "threshold": 0.18585919176082893,
+        "f1": 0.7111984282907662,
+        "test_reports": 276
+      },
+      "Conflict Ground Conflict, Less Severe": {
+        "threshold": 0.24709168926371497,
+        "f1": 0.24324324324324326,
+        "test_reports": 62
+      },
+      "Conflict NMAC": {
+        "threshold": 0.2392934499120453,
+        "f1": 0.8504079782411604,
+        "test_reports": 561
+      },
+      "Deviation - Altitude Crossing Restriction Not Met": {
+        "threshold": 0.12350500519222644,
+        "f1": 0.592964824120603,
+        "test_reports": 89
+      },
+      "Deviation - Altitude Excursion From Assigned Altitude": {
+        "threshold": 0.2479045623068761,
+        "f1": 0.42950819672131146,
+        "test_reports": 352
+      },
+      "Deviation - Altitude Overshoot": {
+        "threshold": 0.255125092236911,
+        "f1": 0.48135593220338985,
+        "test_reports": 164
+      },
+      "Deviation - Speed All Types": {
+        "threshold": 0.1931587917860368,
+        "f1": 0.6020761245674741,
+        "test_reports": 144
+      },
+      "Deviation - Track / Heading All Types": {
+        "threshold": 0.238955616801682,
+        "f1": 0.5834502103786816,
+        "test_reports": 362
+      },
+      "Deviation / Discrepancy - Procedural Clearance": {
+        "threshold": 0.3253021743417743,
+        "f1": 0.5566918630502445,
+        "test_reports": 1333
+      },
+      "Deviation / Discrepancy - Procedural FAR": {
+        "threshold": 0.16069026482275459,
+        "f1": 0.3468372423596304,
+        "test_reports": 935
+      },
+      "Deviation / Discrepancy - Procedural Hazardous Material Violation": {
+        "threshold": 0.10995462789635765,
+        "f1": 0.9504132231404959,
+        "test_reports": 252
+      },
+      "Deviation / Discrepancy - Procedural MEL / CDL": {
+        "threshold": 0.06573131316767132,
+        "f1": 0.6190476190476191,
+        "test_reports": 119
+      },
+      "Deviation / Discrepancy - Procedural Maintenance": {
+        "threshold": 0.07841559345956019,
+        "f1": 0.662613981762918,
+        "test_reports": 353
+      },
+      "Deviation / Discrepancy - Procedural Other / Unknown": {
+        "threshold": 0.15929669250898842,
+        "f1": 0.0,
+        "test_reports": 18
+      },
+      "Deviation / Discrepancy - Procedural Published Material / Policy": {
+        "threshold": 0.2352873843194779,
+        "f1": 0.7438330170777988,
+        "test_reports": 3260
+      },
+      "Deviation / Discrepancy - Procedural Weight And Balance": {
+        "threshold": 0.20328178933881447,
+        "f1": 0.44651162790697674,
+        "test_reports": 138
+      },
+      "Flight Deck / Cabin / Aircraft Event Illness / Injury": {
+        "threshold": 0.2548154652296715,
+        "f1": 0.5789473684210527,
+        "test_reports": 122
+      },
+      "Flight Deck / Cabin / Aircraft Event Other / Unknown": {
+        "threshold": 0.11945442286061107,
+        "f1": 0.21296296296296297,
+        "test_reports": 86
+      },
+      "Flight Deck / Cabin / Aircraft Event Smoke / Fire / Fumes / Odor": {
+        "threshold": 0.25481999066462896,
+        "f1": 0.914364640883978,
+        "test_reports": 354
+      },
+      "Ground Event / Encounter Ground Strike - Aircraft": {
+        "threshold": 0.2896852682201605,
+        "f1": 0.5863874345549738,
+        "test_reports": 99
+      },
+      "Ground Event / Encounter Loss Of Aircraft Control": {
+        "threshold": 0.13439850566463815,
+        "f1": 0.7703984819734345,
+        "test_reports": 285
+      },
+      "Ground Event / Encounter Object": {
+        "threshold": 0.12253417290406361,
+        "f1": 0.4496124031007752,
+        "test_reports": 55
+      },
+      "Ground Event / Encounter Other / Unknown": {
+        "threshold": 0.16163473260788927,
+        "f1": 0.2222222222222222,
+        "test_reports": 138
+      },
+      "Ground Excursion Runway": {
+        "threshold": 0.28264178944749985,
+        "f1": 0.7335423197492164,
+        "test_reports": 145
+      },
+      "Ground Incursion Runway": {
+        "threshold": 0.24364623149975168,
+        "f1": 0.6014492753623188,
+        "test_reports": 122
+      },
+      "Ground Incursion Taxiway": {
+        "threshold": 0.20312711666201802,
+        "f1": 0.5435897435897435,
+        "test_reports": 94
+      },
+      "Inflight Event / Encounter CFTT / CFIT": {
+        "threshold": 0.21817327919921098,
+        "f1": 0.8742138364779874,
+        "test_reports": 513
+      },
+      "Inflight Event / Encounter Fuel Issue": {
+        "threshold": 0.4306403519538746,
+        "f1": 0.8,
+        "test_reports": 119
+      },
+      "Inflight Event / Encounter Loss Of Aircraft Control": {
+        "threshold": 0.10849688688729282,
+        "f1": 0.3982102908277405,
+        "test_reports": 163
+      },
+      "Inflight Event / Encounter Other / Unknown": {
+        "threshold": 0.1030917185801555,
+        "f1": 0.13513513513513514,
+        "test_reports": 59
+      },
+      "Inflight Event / Encounter Unstabilized Approach": {
+        "threshold": 0.2518515014470883,
+        "f1": 0.4918032786885246,
+        "test_reports": 145
+      },
+      "Inflight Event / Encounter Wake Vortex Encounter": {
+        "threshold": 0.1206490698797616,
+        "f1": 0.9112903225806451,
+        "test_reports": 116
+      },
+      "Inflight Event / Encounter Weather / Turbulence": {
+        "threshold": 0.21152498714367868,
+        "f1": 0.6715328467153284,
+        "test_reports": 400
+      }
+    }
+  }
+]
